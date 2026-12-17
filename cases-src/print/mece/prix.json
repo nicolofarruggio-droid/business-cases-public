@@ -1,0 +1,349 @@
+{
+ "family": "prix",
+ "root": {
+  "fr": "À quel prix vendre ce produit ?",
+  "it": "A che prezzo vendere questo prodotto?"
+ },
+ "formula": {
+  "fr": "Plancher (coûts) ≤ Prix ≤ Plafond (valeur pour le client)",
+  "it": "Minimo (costi) ≤ Prezzo ≤ Massimo (valore per il cliente)"
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif du client",
+    "it": "Obiettivo del cliente"
+   },
+   "l": {
+    "fr": "volumes ou marge · objectif chiffré · horizon · image",
+    "it": "volumi o margine · obiettivo in cifre · orizzonte · immagine"
+   },
+   "q": [
+    {
+     "fr": "Le client cherche-t-il plutôt des volumes ou de la marge ?",
+     "it": "Il cliente punta piuttosto ai volumi o al margine?"
+    },
+    {
+     "fr": "A-t-il un objectif chiffré de ventes ou de profit, et à quel horizon ?",
+     "it": "Ha un obiettivo di vendite o di profitto in cifre, e con quale orizzonte?"
+    },
+    {
+     "fr": "Quelle image de marque souhaite-t-il donner ?",
+     "it": "Quale immagine di marca vuole dare?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Produit",
+    "it": "Prodotto"
+   },
+   "l": {
+    "fr": "nouveau ou existant · innovant ou standard · brevet · prix actuel",
+    "it": "nuovo o esistente · innovativo o standard · brevetto · prezzo attuale"
+   },
+   "q": [
+    {
+     "fr": "S'agit-il d'un nouveau produit ou d'un produit existant ?",
+     "it": "Si tratta di un prodotto nuovo o già esistente?"
+    },
+    {
+     "fr": "Qu'a-t-il de différent par rapport à l'existant ?",
+     "it": "Che cosa ha di diverso rispetto a ciò che esiste?"
+    },
+    {
+     "fr": "Quel est le prix actuel, s'il existe ?",
+     "it": "Qual è il prezzo attuale, se esiste?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Acheteur et circuit de vente",
+    "it": "Acquirente e canale di vendita"
+   },
+   "l": {
+    "fr": "qui décide · qui utilise · qui paie · vente directe ou intermédiaires",
+    "it": "chi decide · chi usa · chi paga · vendita diretta o intermediari"
+   },
+   "q": [
+    {
+     "fr": "Qui décide de l'achat, et qui utilise le produit ?",
+     "it": "Chi decide l'acquisto, e chi usa il prodotto?"
+    },
+    {
+     "fr": "Vendons-nous en direct ou via des intermédiaires ?",
+     "it": "Vendiamo direttamente o tramite intermediari?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Plancher : les coûts",
+    "it": "Minimo: i costi"
+   },
+   "when": {
+    "fr": "Le prix minimal pour ne pas perdre d'argent",
+    "it": "Il prezzo minimo per non perdere denaro"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Coût unitaire variable",
+      "it": "Costo unitario variabile"
+     },
+     "l": {
+      "fr": "matières · main-d'œuvre directe · emballage · transport, par unité",
+      "it": "materiali · manodopera diretta · imballaggio · trasporto, per unità"
+     },
+     "q": [
+      {
+       "fr": "Quel est le coût variable par unité produite ?",
+       "it": "Qual è il costo variabile per unità prodotta?"
+      },
+      {
+       "fr": "Comment ce coût évolue-t-il avec les volumes ?",
+       "it": "Come varia questo costo con i volumi?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Coûts fixes à amortir",
+      "it": "Costi fissi da ammortizzare"
+     },
+     "l": {
+      "fr": "R&D · usine · marketing de lancement ÷ volume prévu",
+      "it": "R&S · stabilimento · marketing di lancio ÷ volume previsto"
+     },
+     "q": [
+      {
+       "fr": "Quels coûts fixes le produit doit-il couvrir ?",
+       "it": "Quali costi fissi deve coprire il prodotto?"
+      },
+      {
+       "fr": "Sur quel volume et quelle durée faut-il les amortir ?",
+       "it": "Su quale volume e in quanto tempo vanno ammortizzati?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Marge minimale",
+      "it": "Margine minimo"
+     },
+     "l": {
+      "fr": "marge cible du client · marge des distributeurs",
+      "it": "margine obiettivo del cliente · margine dei distributori"
+     },
+     "q": [
+      {
+       "fr": "Quelle marge minimale le client vise-t-il ?",
+       "it": "Quale margine minimo punta a ottenere il cliente?"
+      },
+      {
+       "fr": "Quelle marge prennent les distributeurs sur ce produit ?",
+       "it": "Quale margine prendono i distributori su questo prodotto?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Référence : le marché",
+    "it": "Riferimento: il mercato"
+   },
+   "when": {
+    "fr": "Les prix que le client voit déjà ailleurs",
+    "it": "I prezzi che il cliente vede già altrove"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Concurrents directs",
+      "it": "Concorrenti diretti"
+     },
+     "l": {
+      "fr": "produits comparables : prix · performance · parts de marché",
+      "it": "prodotti comparabili: prezzo · prestazioni · quote di mercato"
+     },
+     "q": [
+      {
+       "fr": "Quels sont les prix des produits concurrents ?",
+       "it": "Quali sono i prezzi dei prodotti concorrenti?"
+      },
+      {
+       "fr": "Comment se comparent-ils au nôtre en performance ?",
+       "it": "Come si confrontano con il nostro in termini di prestazioni?"
+      },
+      {
+       "fr": "Quelles sont leurs parts de marché ?",
+       "it": "Quali sono le loro quote di mercato?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Substituts",
+      "it": "Sostituti"
+     },
+     "l": {
+      "fr": "autres façons de répondre au besoin · coût de la solution actuelle",
+      "it": "altri modi di soddisfare il bisogno · costo della soluzione attuale"
+     },
+     "q": [
+      {
+       "fr": "Comment les clients répondent-ils à ce besoin aujourd'hui ?",
+       "it": "Come soddisfano oggi i clienti questo bisogno?"
+      },
+      {
+       "fr": "Combien leur coûte cette solution actuelle ?",
+       "it": "Quanto costa loro questa soluzione attuale?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Plafond : la valeur pour le client",
+    "it": "Massimo: il valore per il cliente"
+   },
+   "when": {
+    "fr": "Le prix maximal que le client accepterait de payer",
+    "it": "Il prezzo massimo che il cliente accetterebbe di pagare"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Gains chiffrables",
+      "it": "Benefici quantificabili"
+     },
+     "l": {
+      "fr": "économies · temps gagné · productivité · revenus en plus",
+      "it": "risparmi · tempo guadagnato · produttività · ricavi in più"
+     },
+     "q": [
+      {
+       "fr": "Combien le produit fait-il économiser au client par an ?",
+       "it": "Quanto fa risparmiare il prodotto al cliente ogni anno?"
+      },
+      {
+       "fr": "Avons-nous des données sur le temps ou les revenus gagnés ?",
+       "it": "Abbiamo dati sul tempo o sui ricavi guadagnati?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Avantages non chiffrables",
+      "it": "Vantaggi non quantificabili"
+     },
+     "l": {
+      "fr": "confort · image · design · sécurité → arguments de vente",
+      "it": "comodità · immagine · design · sicurezza → argomenti di vendita"
+     },
+     "q": [
+      {
+       "fr": "Quels autres avantages les clients mettent-ils en avant ?",
+       "it": "Quali altri vantaggi mettono in evidenza i clienti?"
+      },
+      {
+       "fr": "Ces avantages comptent-ils dans leur décision d'achat ?",
+       "it": "Questi vantaggi contano nella loro decisione d'acquisto?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Nous ou tout le secteur ?",
+    "it": "Noi o tutto il settore?"
+   },
+   "l": {
+    "fr": "nos coûts vs ceux des concurrents · marges usuelles du secteur",
+    "it": "i nostri costi vs quelli dei concorrenti · margini abituali del settore"
+   },
+   "q": [
+    {
+     "fr": "Nos coûts unitaires sont-ils proches de ceux des concurrents ?",
+     "it": "I nostri costi unitari sono vicini a quelli dei concorrenti?"
+    },
+    {
+     "fr": "Quelle marge les acteurs du secteur dégagent-ils en général ?",
+     "it": "Quale margine ottengono in genere gli operatori del settore?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Écarts entre segments",
+    "it": "Differenze tra segmenti"
+   },
+   "l": {
+    "fr": "valeur différente selon les segments · études · enquêtes clients",
+    "it": "valore diverso a seconda dei segmenti · studi · indagini sui clienti"
+   },
+   "q": [
+    {
+     "fr": "Avons-nous des études sur ce que les clients sont prêts à payer ?",
+     "it": "Abbiamo studi su quanto i clienti sono disposti a pagare?"
+    },
+    {
+     "fr": "Cette disposition varie-t-elle selon les segments ?",
+     "it": "Questa disponibilità varia a seconda dei segmenti?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Volumes et élasticité",
+    "it": "Volumi ed elasticità"
+   },
+   "l": {
+    "fr": "volume vendu à chaque prix · profit total · réaction aux hausses passées",
+    "it": "volume venduto a ogni prezzo · profitto totale · reazione ai rincari passati"
+   },
+   "q": [
+    {
+     "fr": "Avons-nous une idée des volumes vendus à chaque prix ?",
+     "it": "Abbiamo un'idea dei volumi venduti a ogni prezzo?"
+    },
+    {
+     "fr": "Comment les clients ont-ils réagi aux hausses de prix passées ?",
+     "it": "Come hanno reagito i clienti ai precedenti aumenti di prezzo?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques",
+    "it": "Rischi"
+   },
+   "l": {
+    "fr": "riposte des concurrents · copie du produit · signal de qualité",
+    "it": "reazione dei concorrenti · copia del prodotto · segnale di qualità"
+   },
+   "q": [
+    {
+     "fr": "Comment les concurrents risquent-ils de réagir ?",
+     "it": "Come potrebbero reagire i concorrenti?"
+    },
+    {
+     "fr": "Combien de temps notre avantage peut-il durer ?",
+     "it": "Quanto tempo può durare il nostro vantaggio?"
+    },
+    {
+     "fr": "Le prix envoie-t-il le bon signal de qualité ?",
+     "it": "Il prezzo trasmette il giusto segnale di qualità?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "family": "estimation",
+ "root": {
+  "fr": "Quelle est la taille du marché ?",
+  "it": "Quanto è grande il mercato?"
+ },
+ "formula": {
+  "fr": "Marché = Utilisateurs × Fréquence × Prix",
+  "it": "Mercato = Utenti × Frequenza × Prezzo"
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif de l'estimation",
+    "it": "Obiettivo della stima"
+   },
+   "l": {
+    "fr": "décision à prendre · objectif chiffré du client · précision attendue",
+    "it": "decisione da prendere · obiettivo quantificato del cliente · precisione attesa"
+   },
+   "q": [
+    {
+     "fr": "À quelle décision cette estimation doit-elle servir ?",
+     "it": "A quale decisione deve servire questa stima?"
+    },
+    {
+     "fr": "Quel objectif de ventes le client s'est-il fixé, et à quel horizon ?",
+     "it": "Quale obiettivo di vendita si è dato il cliente, e con quale orizzonte?"
+    },
+    {
+     "fr": "Quel niveau de précision est attendu ?",
+     "it": "Quale livello di precisione è atteso?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Quoi ?",
+    "it": "Cosa?"
+   },
+   "l": {
+    "fr": "produit exact · neuf ou d'occasion · location · services inclus / exclus",
+    "it": "prodotto esatto · nuovo o usato · noleggio · servizi inclusi / esclusi"
+   },
+   "q": [
+    {
+     "fr": "Quel produit ou service exactement devons-nous estimer ?",
+     "it": "Quale prodotto o servizio esattamente dobbiamo stimare?"
+    },
+    {
+     "fr": "Inclut-on l'occasion, la location ou les services associés ?",
+     "it": "Includiamo l'usato, il noleggio o i servizi collegati?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Où et quand ?",
+    "it": "Dove e quando?"
+   },
+   "l": {
+    "fr": "pays · ville · par an ou par mois · aujourd'hui ou projection",
+    "it": "paese · città · all'anno o al mese · oggi o proiezione"
+   },
+   "q": [
+    {
+     "fr": "Sur quelle zone géographique porte l'estimation ?",
+     "it": "Su quale area geografica verte la stima?"
+    },
+    {
+     "fr": "Cherchons-nous un chiffre annuel actuel ou une projection ?",
+     "it": "Cerchiamo un dato annuo attuale o una proiezione?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "En quelle unité ?",
+    "it": "In quale unità?"
+   },
+   "l": {
+    "fr": "volume (unités, personnes) ou valeur (€) · marché total ou nos ventes",
+    "it": "volume (unità, persone) o valore (€) · mercato totale o nostre vendite"
+   },
+   "q": [
+    {
+     "fr": "Souhaitez-vous le résultat en volume ou en valeur ?",
+     "it": "Desidera il risultato in volume o in valore?"
+    },
+    {
+     "fr": "S'agit-il du marché total ou de nos seules ventes ?",
+     "it": "Si tratta del mercato totale o solo delle nostre vendite?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Utilisateurs",
+    "it": "Utenti"
+   },
+   "when": {
+    "fr": "Combien d'acheteurs, segment par segment : base × part concernée × adoption",
+    "it": "Quanti acquirenti, segmento per segmento: base × quota interessata × adozione"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Particuliers",
+      "it": "Privati"
+     },
+     "l": {
+      "fr": "population ou ménages × part concernée × taux d'adoption",
+      "it": "popolazione o famiglie × quota interessata × tasso di adozione"
+     },
+     "q": [
+      {
+       "fr": "Raisonnons-nous par personne ou par ménage ?",
+       "it": "Ragioniamo per persona o per famiglia?"
+      },
+      {
+       "fr": "Quelle part de la population est concernée par ce produit ?",
+       "it": "Quale quota della popolazione è interessata da questo prodotto?"
+      },
+      {
+       "fr": "Parmi elle, quelle part l'utilise réellement ?",
+       "it": "Di questa, quale quota lo usa davvero?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Entreprises et administrations",
+      "it": "Imprese e pubblica amministrazione"
+     },
+     "l": {
+      "fr": "nombre d'organisations par taille ou secteur × part concernée × adoption",
+      "it": "numero di organizzazioni per dimensione o settore × quota interessata × adozione"
+     },
+     "q": [
+      {
+       "fr": "Combien d'entreprises et d'administrations compte la zone ?",
+       "it": "Quante imprese ed enti pubblici ci sono nell'area?"
+      },
+      {
+       "fr": "Quelle part de la demande vient des organisations ?",
+       "it": "Quale quota della domanda viene dalle organizzazioni?"
+      },
+      {
+       "fr": "Le besoin varie-t-il selon la taille ou le secteur ?",
+       "it": "Il bisogno varia in base alla dimensione o al settore?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Fréquence ou volume par utilisateur",
+    "it": "Frequenza o volume per utente"
+   },
+   "when": {
+    "fr": "Combien d'unités chaque utilisateur achète par an, selon le type de produit",
+    "it": "Quante unità acquista ogni utente all'anno, secondo il tipo di prodotto"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Usage récurrent",
+      "it": "Uso ricorrente"
+     },
+     "l": {
+      "fr": "consommables et services : unités par achat × achats par an",
+      "it": "beni di consumo e servizi: unità per acquisto × acquisti all'anno"
+     },
+     "q": [
+      {
+       "fr": "Combien de fois par an un utilisateur achète-t-il ?",
+       "it": "Quante volte all'anno acquista un utente?"
+      },
+      {
+       "fr": "Combien d'unités achète-t-il à chaque fois ?",
+       "it": "Quante unità acquista ogni volta?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Biens durables",
+      "it": "Beni durevoli"
+     },
+     "l": {
+      "fr": "unités possédées × 1 ÷ durée de vie · premier équipement en plus",
+      "it": "unità possedute × 1 ÷ durata di vita · più il primo acquisto"
+     },
+     "q": [
+      {
+       "fr": "Combien d'unités un utilisateur possède-t-il ?",
+       "it": "Quante unità possiede un utente?"
+      },
+      {
+       "fr": "Quelle est la durée de vie moyenne du produit ?",
+       "it": "Qual è la durata di vita media del prodotto?"
+      },
+      {
+       "fr": "Le parc progresse-t-il encore, ou s'agit-il de renouvellement ?",
+       "it": "Il parco cresce ancora, o si tratta di sostituzione?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Prix moyen",
+    "it": "Prezzo medio"
+   },
+   "when": {
+    "fr": "Combien coûte une unité, avec les mêmes segments que les utilisateurs",
+    "it": "Quanto costa un'unità, con gli stessi segmenti degli utenti"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Prix payé par les particuliers",
+      "it": "Prezzo pagato dai privati"
+     },
+     "l": {
+      "fr": "prix moyen par gamme · neuf / occasion si pertinent · promotions",
+      "it": "prezzo medio per gamma · nuovo / usato se pertinente · promozioni"
+     },
+     "q": [
+      {
+       "fr": "Quel est le prix moyen payé par un particulier ?",
+       "it": "Qual è il prezzo medio pagato da un privato?"
+      },
+      {
+       "fr": "Quelle part des achats se fait d'occasion, et à quel prix ?",
+       "it": "Quale quota degli acquisti avviene nell'usato, e a che prezzo?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Prix payé par les organisations",
+      "it": "Prezzo pagato dalle organizzazioni"
+     },
+     "l": {
+      "fr": "prix négocié · remises sur volume · contrats · neuf / occasion",
+      "it": "prezzo negoziato · sconti sul volume · contratti · nuovo / usato"
+     },
+     "q": [
+      {
+       "fr": "Quel prix paient les entreprises en moyenne ?",
+       "it": "Quale prezzo pagano in media le imprese?"
+      },
+      {
+       "fr": "Bénéficient-elles de remises sur volume importantes ?",
+       "it": "Ottengono sconti sul volume importanti?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Ordre de grandeur",
+    "it": "Ordine di grandezza"
+   },
+   "l": {
+    "fr": "par habitant · comparé au PIB · ventes d'un acteur connu",
+    "it": "per abitante · rispetto al PIL · vendite di un operatore noto"
+   },
+   "q": [
+    {
+     "fr": "Avons-nous un chiffre de référence pour comparer notre résultat ?",
+     "it": "Abbiamo un dato di riferimento con cui confrontare il risultato?"
+    },
+    {
+     "fr": "Connaissons-nous les ventes d'un acteur du marché ?",
+     "it": "Conosciamo le vendite di un operatore del mercato?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Recoupement par l'offre",
+    "it": "Verifica dal lato dell'offerta"
+   },
+   "l": {
+    "fr": "points de vente ou machines × capacité × taux d'utilisation",
+    "it": "punti vendita o macchine × capacità × tasso di utilizzo"
+   },
+   "q": [
+    {
+     "fr": "Combien de points de vente ou d'équipements y a-t-il dans la zone ?",
+     "it": "Quanti punti vendita o impianti ci sono nell'area?"
+    },
+    {
+     "fr": "Combien de clients un point de vente sert-il par jour ?",
+     "it": "Quanti clienti serve un punto vendita al giorno?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Doubles comptes et oublis",
+    "it": "Doppi conteggi e omissioni"
+   },
+   "l": {
+    "fr": "segments qui se chevauchent · usages oubliés · saisonnalité",
+    "it": "segmenti che si sovrappongono · usi dimenticati · stagionalità"
+   },
+   "q": [
+    {
+     "fr": "Un même acheteur peut-il figurer dans deux segments ?",
+     "it": "Uno stesso acquirente può rientrare in due segmenti?"
+    },
+    {
+     "fr": "L'activité est-elle saisonnière ?",
+     "it": "L'attività è stagionale?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Hypothèses sensibles",
+    "it": "Ipotesi sensibili"
+   },
+   "l": {
+    "fr": "hypothèses clés · fourchette basse / haute",
+    "it": "ipotesi chiave · forbice bassa / alta"
+   },
+   "q": [
+    {
+     "fr": "Quelle hypothèse vous paraît la plus incertaine ?",
+     "it": "Quale ipotesi Le sembra la più incerta?"
+    },
+    {
+     "fr": "Faut-il donner une fourchette plutôt qu'un chiffre unique ?",
+     "it": "Conviene dare una forbice anziché un numero unico?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "family": "entree",
+ "root": {
+  "fr": "Le client doit-il entrer sur ce marché, et comment ?",
+  "it": "Il cliente deve entrare in questo mercato, e come?"
+ },
+ "formula": {
+  "fr": "",
+  "it": ""
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif chiffré",
+    "it": "Obiettivo quantificato"
+   },
+   "l": {
+    "fr": "chiffre d'affaires ou part de marché visés · horizon",
+    "it": "fatturato o quota di mercato da raggiungere · orizzonte"
+   },
+   "q": [
+    {
+     "fr": "Quel objectif chiffré le client fixe-t-il à cette entrée ?",
+     "it": "Quale obiettivo quantificato fissa il cliente a questo ingresso?"
+    },
+    {
+     "fr": "À quel horizon veut-il l'atteindre ?",
+     "it": "Entro quale orizzonte vuole raggiungerlo?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Périmètre",
+    "it": "Perimetro"
+   },
+   "l": {
+    "fr": "produit ou service · zone géographique · segments visés",
+    "it": "prodotto o servizio · area geografica · segmenti target"
+   },
+   "q": [
+    {
+     "fr": "Quel produit ou service le client veut-il proposer ?",
+     "it": "Quale prodotto o servizio vuole offrire il cliente?"
+    },
+    {
+     "fr": "Sur quelle zone et pour quels clients ?",
+     "it": "In quale area e per quali clienti?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Contexte et motivation",
+    "it": "Contesto e motivazione"
+   },
+   "l": {
+    "fr": "activité actuelle · raison de l'entrée · contraintes",
+    "it": "attività attuale · motivo dell'ingresso · vincoli"
+   },
+   "q": [
+    {
+     "fr": "Quelle est l'activité actuelle du client ?",
+     "it": "Qual è l'attività attuale del cliente?"
+    },
+    {
+     "fr": "Pourquoi envisage-t-il cette entrée maintenant ?",
+     "it": "Perché considera questo ingresso proprio adesso?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Le marché est-il attractif ?",
+    "it": "Il mercato è attraente?"
+   },
+   "when": {
+    "fr": "Externe : le marché vaut-il la peine, quel que soit l'entrant ?",
+    "it": "Esterno: il mercato vale la pena, chiunque sia a entrare?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Taille et croissance",
+      "it": "Dimensione e crescita"
+     },
+     "l": {
+      "fr": "valeur aujourd'hui · croissance · segments · tendances",
+      "it": "valore oggi · crescita · segmenti · tendenze"
+     },
+     "q": [
+      {
+       "fr": "Quelle est la taille du marché aujourd'hui ?",
+       "it": "Quanto vale il mercato oggi?"
+      },
+      {
+       "fr": "À quel rythme croît-il, et quelles tendances le portent ?",
+       "it": "A che ritmo cresce, e quali tendenze lo sostengono?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Rentabilité du secteur",
+      "it": "Redditività del settore"
+     },
+     "l": {
+      "fr": "marges des acteurs en place · structure de coûts",
+      "it": "margini degli operatori presenti · struttura dei costi"
+     },
+     "q": [
+      {
+       "fr": "Quelles marges réalisent les acteurs en place ?",
+       "it": "Quali margini realizzano gli operatori presenti?"
+      },
+      {
+       "fr": "Comment se compose leur structure de coûts ?",
+       "it": "Com'è composta la loro struttura dei costi?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Concurrence et barrières",
+      "it": "Concorrenza e barriere"
+     },
+     "l": {
+      "fr": "concentration · parts de marché · réglementation · licences · douanes",
+      "it": "concentrazione · quote di mercato · normativa · licenze · dazi"
+     },
+     "q": [
+      {
+       "fr": "Combien de concurrents y a-t-il, et avec quelles parts de marché ?",
+       "it": "Quanti concorrenti ci sono, e con quali quote di mercato?"
+      },
+      {
+       "fr": "Existe-t-il des barrières : licences, réglementation, douanes ?",
+       "it": "Esistono barriere: licenze, normativa, dazi?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Pouvons-nous gagner ?",
+    "it": "Possiamo vincere?"
+   },
+   "when": {
+    "fr": "Interne : ce que nous avons, ce qui nous manque, la part qui en découle",
+    "it": "Interno: ciò che abbiamo, ciò che ci manca, la quota che ne deriva"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Atouts transférables",
+      "it": "Punti di forza trasferibili"
+     },
+     "l": {
+      "fr": "marque · technologie · coûts · clients et canaux existants",
+      "it": "marchio · tecnologia · costi · clienti e canali esistenti"
+     },
+     "q": [
+      {
+       "fr": "Quels atouts pouvons-nous transférer sur ce marché ?",
+       "it": "Quali punti di forza possiamo trasferire su questo mercato?"
+      },
+      {
+       "fr": "Nos clients actuels pourraient-ils acheter cette nouvelle offre ?",
+       "it": "I nostri clienti attuali potrebbero acquistare questa nuova offerta?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Compétences manquantes",
+      "it": "Competenze mancanti"
+     },
+     "l": {
+      "fr": "distribution · production · réglementaire · équipes",
+      "it": "distribuzione · produzione · normativa · team"
+     },
+     "q": [
+      {
+       "fr": "Avons-nous déjà la distribution et la production nécessaires ?",
+       "it": "Disponiamo già della distribuzione e della produzione necessarie?"
+      },
+      {
+       "fr": "Quelles compétences devrions-nous acquérir ou recruter ?",
+       "it": "Quali competenze dovremmo acquisire o reclutare?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Part de marché atteignable",
+      "it": "Quota di mercato raggiungibile"
+     },
+     "l": {
+      "fr": "critères d'achat des clients · différenciation · derniers entrants",
+      "it": "criteri d'acquisto dei clienti · differenziazione · ultimi entranti"
+     },
+     "q": [
+      {
+       "fr": "Sur quels critères les clients choisissent-ils leur fournisseur ?",
+       "it": "In base a quali criteri i clienti scelgono il fornitore?"
+      },
+      {
+       "fr": "En quoi notre offre serait-elle différente ?",
+       "it": "In cosa la nostra offerta sarebbe diversa?"
+      },
+      {
+       "fr": "Quelle part de marché ont obtenue les derniers entrants ?",
+       "it": "Quale quota di mercato hanno ottenuto gli ultimi entranti?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Est-ce rentable ?",
+    "it": "È redditizio?"
+   },
+   "when": {
+    "fr": "Ce que l'on met, ce que l'on gagne chaque année, et la règle de décision",
+    "it": "Quanto si investe, quanto si guadagna ogni anno, e la regola di decisione"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Investissement",
+      "it": "Investimento"
+     },
+     "l": {
+      "fr": "coût initial · délai de mise sur le marché",
+      "it": "costo iniziale · tempo di arrivo sul mercato"
+     },
+     "q": [
+      {
+       "fr": "Quel investissement initial l'entrée nécessite-t-elle ?",
+       "it": "Quale investimento iniziale richiede l'ingresso?"
+      },
+      {
+       "fr": "Combien de temps faut-il pour arriver sur le marché ?",
+       "it": "Quanto tempo serve per arrivare sul mercato?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Revenus et coûts",
+      "it": "Ricavi e costi"
+     },
+     "l": {
+      "fr": "volume × prix · coûts variables et fixes · profit annuel",
+      "it": "volume × prezzo · costi variabili e fissi · profitto annuo"
+     },
+     "q": [
+      {
+       "fr": "Quels volumes et quel prix pouvons-nous viser ?",
+       "it": "Quali volumi e quale prezzo possiamo puntare?"
+      },
+      {
+       "fr": "Quels seraient nos coûts variables et fixes ?",
+       "it": "Quali sarebbero i nostri costi variabili e fissi?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Critères du client",
+      "it": "Criteri del cliente"
+     },
+     "l": {
+      "fr": "point mort · délai de récupération · VAN",
+      "it": "punto di pareggio · tempo di rientro · VAN"
+     },
+     "q": [
+      {
+       "fr": "Le client a-t-il un critère : délai de récupération, VAN ?",
+       "it": "Il cliente ha un criterio: tempo di rientro, VAN?"
+      },
+      {
+       "fr": "Quel délai de récupération maximal accepte-t-il ?",
+       "it": "Quale tempo di rientro massimo accetta?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Comment entrer ?",
+    "it": "Come entrare?"
+   },
+   "when": {
+    "fr": "Les trois modes possibles : seul, avec un partenaire, en rachetant",
+    "it": "Le tre modalità possibili: da soli, con un partner, acquisendo"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Croissance interne",
+      "it": "Crescita interna"
+     },
+     "l": {
+      "fr": "contrôle total · lent · investissement porté seul",
+      "it": "controllo totale · lento · investimento sostenuto da soli"
+     },
+     "q": [
+      {
+       "fr": "Avons-nous les ressources pour entrer seuls ?",
+       "it": "Abbiamo le risorse per entrare da soli?"
+      },
+      {
+       "fr": "Combien de temps faudrait-il pour être opérationnels ?",
+       "it": "Quanto tempo servirebbe per essere operativi?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Partenariat / coentreprise",
+      "it": "Partnership / joint venture"
+     },
+     "l": {
+      "fr": "partage des risques et des gains · plus rapide · contrôle partagé",
+      "it": "rischi e guadagni condivisi · più rapido · controllo condiviso"
+     },
+     "q": [
+      {
+       "fr": "Existe-t-il des partenaires possibles sur ce marché ?",
+       "it": "Esistono possibili partner su questo mercato?"
+      },
+      {
+       "fr": "Le client accepte-t-il de partager le contrôle ?",
+       "it": "Il cliente accetta di condividere il controllo?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Acquisition",
+      "it": "Acquisizione"
+     },
+     "l": {
+      "fr": "immédiat · cher · intégration",
+      "it": "immediato · costoso · integrazione"
+     },
+     "q": [
+      {
+       "fr": "Y a-t-il des cibles à racheter, et à quel prix ?",
+       "it": "Ci sono aziende da acquisire, e a che prezzo?"
+      },
+      {
+       "fr": "Avons-nous les moyens financiers d'une acquisition ?",
+       "it": "Abbiamo i mezzi finanziari per un'acquisizione?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Réaction des concurrents",
+    "it": "Reazione dei concorrenti"
+   },
+   "l": {
+    "fr": "guerre des prix · représailles · nouveaux entrants",
+    "it": "guerra dei prezzi · ritorsioni · nuovi entranti"
+   },
+   "q": [
+    {
+     "fr": "Comment les concurrents pourraient-ils réagir à notre arrivée ?",
+     "it": "Come potrebbero reagire i concorrenti al nostro arrivo?"
+    },
+    {
+     "fr": "D'autres acteurs préparent-ils aussi leur entrée ?",
+     "it": "Altri operatori stanno preparando anche loro l'ingresso?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques internes",
+    "it": "Rischi interni"
+   },
+   "l": {
+    "fr": "cannibalisation · coût d'opportunité · image",
+    "it": "cannibalizzazione · costo opportunità · immagine"
+   },
+   "q": [
+    {
+     "fr": "Cette entrée risque-t-elle de cannibaliser nos ventes actuelles ?",
+     "it": "Questo ingresso rischia di cannibalizzare le nostre vendite attuali?"
+    },
+    {
+     "fr": "À quels autres projets devrions-nous renoncer ?",
+     "it": "A quali altri progetti dovremmo rinunciare?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques externes",
+    "it": "Rischi esterni"
+   },
+   "l": {
+    "fr": "réglementation · change · conjoncture · évolution de la demande",
+    "it": "normativa · cambi · congiuntura · evoluzione della domanda"
+   },
+   "q": [
+    {
+     "fr": "La réglementation pourrait-elle changer à court terme ?",
+     "it": "La normativa potrebbe cambiare a breve termine?"
+    },
+    {
+     "fr": "Sommes-nous exposés au change ou à la conjoncture ?",
+     "it": "Siamo esposti ai cambi o alla congiuntura?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Sensibilité et sortie",
+    "it": "Sensibilità e uscita"
+   },
+   "l": {
+    "fr": "scénario pessimiste · hypothèses clés · coût de sortie",
+    "it": "scenario pessimistico · ipotesi chiave · costo di uscita"
+   },
+   "q": [
+    {
+     "fr": "Le projet reste-t-il rentable si les ventes sont 20 % plus faibles ?",
+     "it": "Il progetto resta redditizio se le vendite calano del 20%?"
+    },
+    {
+     "fr": "Que coûterait une sortie si l'entrée échouait ?",
+     "it": "Quanto costerebbe uscire se l'ingresso fallisse?"
+    }
+   ]
+  }
+ ]
+}

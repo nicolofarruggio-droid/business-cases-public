@@ -1,0 +1,313 @@
+{
+ "family": "operations",
+ "root": {
+  "fr": "Comment améliorer cette opération (délai, coût, capacité, qualité) ?",
+  "it": "Come migliorare questa operazione (tempi, costi, capacità, qualità)?"
+ },
+ "formula": {
+  "fr": "Délai ou coût total = amont + cœur + aval",
+  "it": "Tempo o costo totale = monte + centro + valle"
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif",
+    "it": "Obiettivo"
+   },
+   "l": {
+    "fr": "quel indicateur · valeur actuelle · cible chiffrée · horizon",
+    "it": "quale indicatore · valore attuale · obiettivo numerico · orizzonte"
+   },
+   "q": [
+    {
+     "fr": "Quel indicateur voulons-nous améliorer : coût, délai, capacité, qualité ?",
+     "it": "Quale indicatore vogliamo migliorare: costo, tempi, capacità, qualità?"
+    },
+    {
+     "fr": "Quelle est la valeur actuelle, et quelle cible visons-nous ?",
+     "it": "Qual è il valore attuale, e quale obiettivo vogliamo raggiungere?"
+    },
+    {
+     "fr": "En combien de temps devons-nous l'atteindre ?",
+     "it": "Entro quanto tempo dobbiamo raggiungerlo?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Processus actuel",
+    "it": "Processo attuale"
+   },
+   "l": {
+    "fr": "amont (fournisseurs) · cœur (production, entrepôt) · aval (livraison au client)",
+    "it": "a monte (fornitori) · centro (produzione, magazzino) · a valle (consegna al cliente)"
+   },
+   "q": [
+    {
+     "fr": "Pouvez-vous me décrire les étapes du processus, des fournisseurs au client ?",
+     "it": "Può descrivermi le fasi del processo, dai fornitori al cliente?"
+    },
+    {
+     "fr": "Quelles étapes faisons-nous nous-mêmes, lesquelles sont sous-traitées ?",
+     "it": "Quali fasi svolgiamo noi e quali sono esternalizzate?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Temps et coût par étape",
+    "it": "Tempi e costi per fase"
+   },
+   "l": {
+    "fr": "délai par étape · coût par étape · attentes · goulot d'étranglement",
+    "it": "tempi per fase · costi per fase · attese · collo di bottiglia"
+   },
+   "q": [
+    {
+     "fr": "Comment se répartissent le délai et le coût entre amont, cœur et aval ?",
+     "it": "Come si ripartiscono tempi e costi tra monte, centro e valle?"
+    },
+    {
+     "fr": "Quelle étape prend le plus de temps ou crée des attentes ?",
+     "it": "Quale fase richiede più tempo o crea attese?"
+    },
+    {
+     "fr": "Quels postes concentrent l'essentiel du coût ?",
+     "it": "Quali voci concentrano la maggior parte del costo?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Optimiser le processus actuel",
+    "it": "Ottimizzare il processo attuale"
+   },
+   "when": {
+    "fr": "Garder les mêmes étapes, mais faire chacune plus vite ou moins cher.",
+    "it": "Mantenere le stesse fasi, ma rendere ciascuna più rapida o meno costosa."
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Amont : fournisseurs et achats",
+      "it": "A monte: fornitori e acquisti"
+     },
+     "l": {
+      "fr": "choix des fournisseurs · proximité · regroupement des volumes · négociation",
+      "it": "scelta dei fornitori · vicinanza · consolidamento dei volumi · negoziazione"
+     },
+     "q": [
+      {
+       "fr": "Combien de fournisseurs avons-nous, et où sont-ils situés ?",
+       "it": "Quanti fornitori abbiamo, e dove si trovano?"
+      },
+      {
+       "fr": "Quels sont leurs délais de livraison et leur fiabilité ?",
+       "it": "Quali sono i loro tempi di consegna e la loro affidabilità?"
+      },
+      {
+       "fr": "Pouvons-nous regrouper nos volumes ou renégocier les conditions ?",
+       "it": "Possiamo consolidare i volumi o rinegoziare le condizioni?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Cœur : production ou entrepôt",
+      "it": "Centro: produzione o magazzino"
+     },
+     "l": {
+      "fr": "taux d'utilisation · automatisation · digitalisation · productivité · organisation",
+      "it": "tasso di utilizzo · automazione · digitalizzazione · produttività · organizzazione"
+     },
+     "q": [
+      {
+       "fr": "Nos sites tournent-ils à pleine capacité ?",
+       "it": "I nostri siti lavorano a piena capacità?"
+      },
+      {
+       "fr": "Quel est le niveau d'automatisation et de digitalisation ?",
+       "it": "Qual è il livello di automazione e digitalizzazione?"
+      },
+      {
+       "fr": "Comment sont organisés les équipes et les horaires ?",
+       "it": "Come sono organizzati i team e gli orari?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Aval : logistique et livraison",
+      "it": "A valle: logistica e consegna"
+     },
+     "l": {
+      "fr": "transporteurs · réseau d'entrepôts · tournées · moyens propres ou externes",
+      "it": "trasportatori · rete di magazzini · giri di consegna · mezzi propri o esterni"
+     },
+     "q": [
+      {
+       "fr": "Comment livrons-nous le client final aujourd'hui ?",
+       "it": "Come consegniamo oggi al cliente finale?"
+      },
+      {
+       "fr": "Utilisons-nous nos propres moyens ou des transporteurs externes ?",
+       "it": "Usiamo mezzi nostri o trasportatori esterni?"
+      },
+      {
+       "fr": "Combien coûte et combien de temps prend la livraison ?",
+       "it": "Quanto costa e quanto tempo richiede la consegna?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Créer un nouveau processus",
+    "it": "Creare un nuovo processo"
+   },
+   "when": {
+    "fr": "Changer les étapes elles-mêmes : en retirer, ou revoir qui fait quoi.",
+    "it": "Cambiare le fasi stesse: toglierne alcune, o rivedere chi fa cosa."
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Supprimer une étape",
+      "it": "Eliminare una fase"
+     },
+     "l": {
+      "fr": "étapes sans valeur pour le client · livraison directe du fournisseur au client",
+      "it": "fasi senza valore per il cliente · consegna diretta dal fornitore al cliente"
+     },
+     "q": [
+      {
+       "fr": "Quelles étapes n'apportent pas de valeur au client ?",
+       "it": "Quali fasi non portano valore al cliente?"
+      },
+      {
+       "fr": "Le fournisseur pourrait-il livrer directement le client final ?",
+       "it": "Il fornitore potrebbe consegnare direttamente al cliente finale?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Changer de modèle",
+      "it": "Cambiare modello"
+     },
+     "l": {
+      "fr": "ajouter ou déplacer une étape (stock local) · externaliser ou internaliser · technologie",
+      "it": "aggiungere/spostare una fase (stock locale) · esternalizzare o internalizzare · tecnologia"
+     },
+     "q": [
+      {
+       "fr": "Pourrions-nous détenir notre propre stock près des clients ?",
+       "it": "Potremmo avere un nostro stock vicino ai clienti?"
+      },
+      {
+       "fr": "Un prestataire ferait-il mieux et moins cher que nous ?",
+       "it": "Un fornitore esterno farebbe meglio e a minor costo di noi?"
+      },
+      {
+       "fr": "Une nouvelle technologie permettrait-elle de revoir le processus ?",
+       "it": "Una nuova tecnologia permetterebbe di ripensare il processo?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Nous ou tout le secteur ?",
+    "it": "Noi o tutto il settore?"
+   },
+   "l": {
+    "fr": "coûts, délais et productivité vs concurrents · meilleures pratiques",
+    "it": "costi, tempi e produttività vs concorrenti · migliori pratiche"
+   },
+   "q": [
+    {
+     "fr": "Nos coûts et délais sont-ils comparables à ceux des concurrents ?",
+     "it": "I nostri costi e tempi sono in linea con quelli dei concorrenti?"
+    },
+    {
+     "fr": "Un concurrent fait-il déjà nettement mieux, et comment ?",
+     "it": "Un concorrente fa già molto meglio, e come?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Gain vs investissement",
+    "it": "Guadagno vs investimento"
+   },
+   "l": {
+    "fr": "gain de délai ou de coût · investissement · délai de récupération",
+    "it": "riduzione di tempi o costi · investimento · tempo di recupero"
+   },
+   "q": [
+    {
+     "fr": "Quel investissement chaque solution demanderait-elle ?",
+     "it": "Quale investimento richiederebbe ciascuna soluzione?"
+    },
+    {
+     "fr": "Combien de temps et de coût gagnerions-nous par rapport à aujourd'hui ?",
+     "it": "Quanto tempo e quanto costo risparmieremmo rispetto a oggi?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques : clients et fournisseurs",
+    "it": "Rischi: clienti e fornitori"
+   },
+   "l": {
+    "fr": "qualité · niveau de service · capacité des fournisseurs · contrats · dépendance",
+    "it": "qualità · livello di servizio · capacità dei fornitori · contratti · dipendenza"
+   },
+   "q": [
+    {
+     "fr": "Le changement risque-t-il de dégrader la qualité ou le service ?",
+     "it": "Il cambiamento rischia di peggiorare la qualità o il servizio?"
+    },
+    {
+     "fr": "Nos fournisseurs peuvent-ils suivre ce changement ?",
+     "it": "I nostri fornitori possono sostenere questo cambiamento?"
+    },
+    {
+     "fr": "Sommes-nous liés par des contrats ou trop dépendants d'un fournisseur ?",
+     "it": "Siamo vincolati da contratti o troppo dipendenti da un fornitore?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Mise en œuvre",
+    "it": "Messa in opera"
+   },
+   "l": {
+    "fr": "budget · délai · pilote · montée en charge · adhésion des équipes",
+    "it": "budget · tempi · progetto pilota · aumento graduale dei volumi · adesione dei team"
+   },
+   "q": [
+    {
+     "fr": "Quel budget et quel délai avons-nous pour la mise en œuvre ?",
+     "it": "Quale budget e quali tempi abbiamo per la messa in opera?"
+    },
+    {
+     "fr": "Pouvons-nous tester d'abord sur un site ou une région ?",
+     "it": "Possiamo fare prima un test su un sito o una regione?"
+    },
+    {
+     "fr": "Les équipes sont-elles prêtes à changer leur façon de travailler ?",
+     "it": "I team sono pronti a cambiare il modo di lavorare?"
+    }
+   ]
+  }
+ ]
+}

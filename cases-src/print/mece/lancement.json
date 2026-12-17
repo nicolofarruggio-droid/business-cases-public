@@ -1,0 +1,469 @@
+{
+ "family": "lancement",
+ "root": {
+  "fr": "Faut-il lancer ce produit, et comment ?",
+  "it": "Conviene lanciare questo prodotto, e come?"
+ },
+ "formula": {
+  "fr": "",
+  "it": ""
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif chiffré",
+    "it": "Obiettivo in cifre"
+   },
+   "l": {
+    "fr": "ventes ou part de marché visée · horizon · critère de décision",
+    "it": "vendite o quota di mercato obiettivo · orizzonte · criterio di decisione"
+   },
+   "q": [
+    {
+     "fr": "Quel objectif de ventes le client fixe-t-il, et à quel horizon ?",
+     "it": "Quale obiettivo di vendite fissa il cliente, e con quale orizzonte?"
+    },
+    {
+     "fr": "Le client a-t-il un délai de retour sur investissement cible ?",
+     "it": "Il cliente ha un tempo di rientro dell'investimento obiettivo?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Produit et contexte",
+    "it": "Prodotto e contesto"
+   },
+   "l": {
+    "fr": "nature du produit · stade de développement · pourquoi maintenant",
+    "it": "natura del prodotto · stadio di sviluppo · perché ora"
+   },
+   "q": [
+    {
+     "fr": "Qu'est-ce qui pousse le client à lancer ce produit maintenant ?",
+     "it": "Che cosa spinge il cliente a lanciare questo prodotto ora?"
+    },
+    {
+     "fr": "Le produit est-il déjà développé, ou encore à l'état de projet ?",
+     "it": "Il prodotto è già sviluppato, o è ancora un progetto?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Périmètre",
+    "it": "Perimetro"
+   },
+   "l": {
+    "fr": "pays ou régions visés · seul ou avec un partenaire",
+    "it": "paesi o regioni target · da soli o con un partner"
+   },
+   "q": [
+    {
+     "fr": "Sur quels pays ou régions le lancement est-il envisagé ?",
+     "it": "In quali paesi o regioni si prevede il lancio?"
+    },
+    {
+     "fr": "Le client veut-il lancer seul ou avec un partenaire ?",
+     "it": "Il cliente vuole lanciare da solo o con un partner?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Le marché",
+    "it": "Il mercato"
+   },
+   "when": {
+    "fr": "Y a-t-il une demande suffisante, et qui la sert déjà ?",
+    "it": "C'è una domanda sufficiente, e chi la serve già?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Besoin et cible",
+      "it": "Bisogno e target"
+     },
+     "l": {
+      "fr": "problème résolu · segments cibles · intérêt testé",
+      "it": "problema risolto · segmenti target · interesse verificato"
+     },
+     "q": [
+      {
+       "fr": "Quel problème le produit résout-il pour le client ?",
+       "it": "Quale problema risolve il prodotto per il cliente?"
+      },
+      {
+       "fr": "À quels clients s'adresse-t-il en priorité ?",
+       "it": "A quali clienti si rivolge in via prioritaria?"
+      },
+      {
+       "fr": "Avons-nous testé l'intérêt des clients ?",
+       "it": "Abbiamo verificato l'interesse dei clienti?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Taille et croissance",
+      "it": "Dimensione e crescita"
+     },
+     "l": {
+      "fr": "taille (top-down ou bottom-up) · croissance · tendances",
+      "it": "dimensione (top-down o bottom-up) · crescita · tendenze"
+     },
+     "q": [
+      {
+       "fr": "Avons-nous des données sur la taille du marché visé ?",
+       "it": "Abbiamo dati sulla dimensione del mercato target?"
+      },
+      {
+       "fr": "À quel rythme ce marché croît-il ?",
+       "it": "A che ritmo cresce questo mercato?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Concurrence",
+      "it": "Concorrenza"
+     },
+     "l": {
+      "fr": "acteurs en place · parts de marché · prix · barrières à l'entrée",
+      "it": "operatori presenti · quote di mercato · prezzi · barriere all'ingresso"
+     },
+     "q": [
+      {
+       "fr": "Qui sont les principaux acteurs, et quelles sont leurs parts ?",
+       "it": "Chi sono i principali operatori, e quali sono le loro quote?"
+      },
+      {
+       "fr": "À quel prix vendent-ils leurs produits ?",
+       "it": "A che prezzo vendono i loro prodotti?"
+      },
+      {
+       "fr": "Y a-t-il des barrières à l'entrée importantes ?",
+       "it": "Ci sono barriere all'ingresso importanti?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Notre capacité à réussir",
+    "it": "La nostra capacità di riuscire"
+   },
+   "when": {
+    "fr": "Pouvons-nous concevoir, produire et vendre mieux que les autres ?",
+    "it": "Possiamo progettare, produrre e vendere meglio degli altri?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Différenciation de l'offre",
+      "it": "Differenziazione dell'offerta"
+     },
+     "l": {
+      "fr": "prix · qualité · usage · marque · brevet",
+      "it": "prezzo · qualità · uso · marchio · brevetto"
+     },
+     "q": [
+      {
+       "fr": "En quoi notre produit est-il différent des offres existantes ?",
+       "it": "In che cosa il nostro prodotto si distingue dalle offerte esistenti?"
+      },
+      {
+       "fr": "Notre marque est-elle connue sur ce marché ?",
+       "it": "Il nostro marchio è conosciuto in questo mercato?"
+      },
+      {
+       "fr": "Le produit est-il protégé par un brevet ?",
+       "it": "Il prodotto è protetto da un brevetto?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Production",
+      "it": "Produzione"
+     },
+     "l": {
+      "fr": "capacité · qualité · fournisseurs · normes et autorisations",
+      "it": "capacità · qualità · fornitori · norme e autorizzazioni"
+     },
+     "q": [
+      {
+       "fr": "Pouvons-nous produire avec nos installations actuelles ?",
+       "it": "Possiamo produrre con i nostri impianti attuali?"
+      },
+      {
+       "fr": "Avons-nous déjà des fournisseurs pour ce produit ?",
+       "it": "Abbiamo già dei fornitori per questo prodotto?"
+      },
+      {
+       "fr": "Le produit nécessite-t-il des autorisations particulières ?",
+       "it": "Il prodotto richiede autorizzazioni particolari?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Vente et distribution",
+      "it": "Vendita e distribuzione"
+     },
+     "l": {
+      "fr": "force de vente · canaux · partenaires de distribution",
+      "it": "forza vendita · canali · partner di distribuzione"
+     },
+     "q": [
+      {
+       "fr": "Nos canaux actuels atteignent-ils les clients visés ?",
+       "it": "I nostri canali attuali raggiungono i clienti target?"
+      },
+      {
+       "fr": "Notre force de vente sait-elle vendre ce type de produit ?",
+       "it": "La nostra forza vendita sa vendere questo tipo di prodotto?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "La rentabilité",
+    "it": "La redditività"
+   },
+   "when": {
+    "fr": "Le lancement rapporte-t-il plus qu'il ne coûte ?",
+    "it": "Il lancio rende più di quanto costa?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Économie unitaire",
+      "it": "Economia unitaria"
+     },
+     "l": {
+      "fr": "prix − coût variable = marge unitaire",
+      "it": "prezzo − costo variabile = margine unitario"
+     },
+     "q": [
+      {
+       "fr": "À quel prix prévoyons-nous de vendre le produit ?",
+       "it": "A che prezzo prevediamo di vendere il prodotto?"
+      },
+      {
+       "fr": "Quel est le coût variable par unité ?",
+       "it": "Qual è il costo variabile per unità?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Point mort et part de marché",
+      "it": "Pareggio e quota di mercato"
+     },
+     "l": {
+      "fr": "coûts fixes ÷ marge unitaire → part de marché nécessaire",
+      "it": "costi fissi ÷ margine unitario → quota di mercato necessaria"
+     },
+     "q": [
+      {
+       "fr": "Quels coûts fixes le lancement ajouterait-il ?",
+       "it": "Quali costi fissi aggiungerebbe il lancio?"
+      },
+      {
+       "fr": "Quelle part de marché semble atteignable ?",
+       "it": "Quale quota di mercato sembra raggiungibile?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Investissement et retour",
+      "it": "Investimento e ritorno"
+     },
+     "l": {
+      "fr": "investissement initial · flux annuels · délai de récupération · VAN",
+      "it": "investimento iniziale · flussi annui · tempo di rientro · VAN"
+     },
+     "q": [
+      {
+       "fr": "Quel investissement initial le lancement demande-t-il ?",
+       "it": "Quale investimento iniziale richiede il lancio?"
+      },
+      {
+       "fr": "Quels flux de trésorerie attend-on les premières années ?",
+       "it": "Quali flussi di cassa si prevedono nei primi anni?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Le plan de lancement",
+    "it": "Il piano di lancio"
+   },
+   "when": {
+    "fr": "Comment lancer concrètement, si la réponse est oui ?",
+    "it": "Come lanciare concretamente, se la risposta è sì?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Qui : la cible de départ",
+      "it": "Chi: il target di partenza"
+     },
+     "l": {
+      "fr": "segment prioritaire au lancement, puis élargissement",
+      "it": "segmento prioritario al lancio, poi allargamento"
+     },
+     "q": [
+      {
+       "fr": "Quel segment est le plus facile à convaincre en premier ?",
+       "it": "Quale segmento è il più facile da convincere per primo?"
+      },
+      {
+       "fr": "Quels segments pourrions-nous viser ensuite ?",
+       "it": "Quali segmenti potremmo puntare in seguito?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Quoi : l'offre lancée",
+      "it": "Cosa: l'offerta lanciata"
+     },
+     "l": {
+      "fr": "format · version unique ou gamme · prix de lancement",
+      "it": "formato · versione unica o gamma · prezzo di lancio"
+     },
+     "q": [
+      {
+       "fr": "Sous quelle forme le produit sera-t-il proposé ?",
+       "it": "In quale forma sarà proposto il prodotto?"
+      },
+      {
+       "fr": "Lançons-nous une seule version ou une gamme ?",
+       "it": "Lanciamo una sola versione o una gamma?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Comment : canaux et calendrier",
+      "it": "Come: canali e calendario"
+     },
+     "l": {
+      "fr": "canaux choisis · communication · marché pilote · calendrier",
+      "it": "canali scelti · comunicazione · mercato pilota · calendario"
+     },
+     "q": [
+      {
+       "fr": "Quel budget marketing est prévu pour le lancement ?",
+       "it": "Quale budget di marketing è previsto per il lancio?"
+      },
+      {
+       "fr": "Un test sur un marché pilote est-il envisageable ?",
+       "it": "È possibile un test su un mercato pilota?"
+      },
+      {
+       "fr": "Quel calendrier de lancement le client envisage-t-il ?",
+       "it": "Quale calendario di lancio prevede il cliente?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Nous ou tout le secteur ?",
+    "it": "Noi o tutto il settore?"
+   },
+   "l": {
+    "fr": "lancements comparables chez nous et chez les concurrents",
+    "it": "lanci comparabili da noi e presso i concorrenti"
+   },
+   "q": [
+    {
+     "fr": "Des produits similaires ont-ils réussi chez des concurrents ?",
+     "it": "Prodotti simili hanno avuto successo presso i concorrenti?"
+    },
+    {
+     "fr": "Le client a-t-il déjà réussi des lancements similaires ?",
+     "it": "Il cliente ha già realizzato con successo lanci simili?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Cannibalisation",
+    "it": "Cannibalizzazione"
+   },
+   "l": {
+    "fr": "ventes prises à nos autres produits · marge perdue",
+    "it": "vendite tolte ai nostri altri prodotti · margine perso"
+   },
+   "q": [
+    {
+     "fr": "Le nouveau produit remplacerait-il certains de nos produits ?",
+     "it": "Il nuovo prodotto sostituirebbe alcuni dei nostri prodotti?"
+    },
+    {
+     "fr": "Quelle marge font ces produits existants ?",
+     "it": "Quale margine generano questi prodotti esistenti?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques",
+    "it": "Rischi"
+   },
+   "l": {
+    "fr": "adoption lente · riposte des concurrents · retards d'exécution",
+    "it": "adozione lenta · reazione dei concorrenti · ritardi di esecuzione"
+   },
+   "q": [
+    {
+     "fr": "Les clients devront-ils changer leurs habitudes ?",
+     "it": "I clienti dovranno cambiare le loro abitudini?"
+    },
+    {
+     "fr": "Comment les concurrents ont-ils réagi aux derniers entrants ?",
+     "it": "Come hanno reagito i concorrenti agli ultimi entranti?"
+    },
+    {
+     "fr": "Quelles sont les étapes les plus risquées du calendrier ?",
+     "it": "Quali sono le tappe più rischiose del calendario?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Sensibilité des hypothèses",
+    "it": "Sensibilità delle ipotesi"
+   },
+   "l": {
+    "fr": "prix · volumes · coûts : le projet tient-il si l'un dérape ?",
+    "it": "prezzo · volumi · costi: il progetto regge se uno sfora?"
+   },
+   "q": [
+    {
+     "fr": "Quelle est la fiabilité des prévisions de ventes ?",
+     "it": "Quanto sono affidabili le previsioni di vendita?"
+    },
+    {
+     "fr": "Quels coûts sont les plus incertains ?",
+     "it": "Quali costi sono i più incerti?"
+    }
+   ]
+  }
+ ]
+}

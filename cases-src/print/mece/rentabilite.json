@@ -1,0 +1,321 @@
+{
+ "family": "rentabilite",
+ "root": {
+  "fr": "Pourquoi le profit baisse-t-il ?",
+  "it": "Perché il profitto è in calo?"
+ },
+ "formula": {
+  "fr": "Profit = Revenus − Coûts",
+  "it": "Profitto = Ricavi − Costi"
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif chiffré",
+    "it": "Obiettivo quantificato"
+   },
+   "l": {
+    "fr": "marge ou profit visé · horizon · contraintes du client",
+    "it": "margine o profitto da raggiungere · orizzonte · vincoli del cliente"
+   },
+   "q": [
+    {
+     "fr": "Quel niveau de profit ou de marge le client vise-t-il ?",
+     "it": "Quale livello di profitto o di margine punta a raggiungere il cliente?"
+    },
+    {
+     "fr": "Dans quel délai souhaite-t-il revenir à ce niveau ?",
+     "it": "Entro quanto tempo vuole tornare a quel livello?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Ampleur et calendrier",
+    "it": "Entità e tempistica"
+   },
+   "l": {
+    "fr": "tendance sur 3–5 ans · baisse brutale ou progressive",
+    "it": "andamento su 3–5 anni · calo improvviso o graduale"
+   },
+   "q": [
+    {
+     "fr": "Depuis quand le profit baisse-t-il ?",
+     "it": "Da quando il profitto è in calo?"
+    },
+    {
+     "fr": "De combien, en valeur et en points de marge ?",
+     "it": "Di quanto, in valore e in punti di margine?"
+    },
+    {
+     "fr": "La baisse est-elle brutale ou progressive ?",
+     "it": "Il calo è improvviso o graduale?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Périmètre et modèle d'affaires",
+    "it": "Perimetro e modello di business"
+   },
+   "l": {
+    "fr": "produits · clients · canaux · régions · sources de revenus",
+    "it": "prodotti · clienti · canali · regioni · fonti di ricavo"
+   },
+   "q": [
+    {
+     "fr": "Quels produits vendons-nous, à quels clients et par quels canaux ?",
+     "it": "Quali prodotti vendiamo, a quali clienti e attraverso quali canali?"
+    },
+    {
+     "fr": "Quelles sont nos principales sources de revenus, et leur poids ?",
+     "it": "Quali sono le nostre principali fonti di ricavo, e quanto pesano?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Changements récents",
+    "it": "Cambiamenti recenti"
+   },
+   "l": {
+    "fr": "stratégie · organisation · offre · événement particulier",
+    "it": "strategia · organizzazione · offerta · evento particolare"
+   },
+   "q": [
+    {
+     "fr": "L'entreprise a-t-elle changé quelque chose récemment ?",
+     "it": "L'azienda ha cambiato qualcosa di recente?"
+    },
+    {
+     "fr": "Y a-t-il eu un événement particulier sur la période ?",
+     "it": "C'è stato un evento particolare nel periodo?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Revenus",
+    "it": "Ricavi"
+   },
+   "when": {
+    "fr": "Revenus = Σ prix × volume : effet prix, effet volume, effet mix",
+    "it": "Ricavi = Σ prezzo × volume: effetto prezzo, effetto volume, effetto mix"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Prix",
+      "it": "Prezzo"
+     },
+     "l": {
+      "fr": "prix catalogue · remises et promotions · prix net par unité",
+      "it": "prezzo di listino · sconti e promozioni · prezzo netto per unità"
+     },
+     "q": [
+      {
+       "fr": "Nos prix ont-ils évolué ces dernières années ?",
+       "it": "I nostri prezzi sono cambiati negli ultimi anni?"
+      },
+      {
+       "fr": "Accordons-nous plus de remises ou de promotions ?",
+       "it": "Concediamo più sconti o promozioni?"
+      },
+      {
+       "fr": "Où se situent nos prix face aux concurrents ?",
+       "it": "Come si posizionano i nostri prezzi rispetto ai concorrenti?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Volume",
+      "it": "Volume"
+     },
+     "l": {
+      "fr": "taille du marché × part de marché · clients perdus · fréquence d'achat",
+      "it": "dimensione del mercato × quota di mercato · clienti persi · frequenza d'acquisto"
+     },
+     "q": [
+      {
+       "fr": "Nos volumes vendus baissent-ils, et de combien ?",
+       "it": "I nostri volumi venduti sono in calo, e di quanto?"
+      },
+      {
+       "fr": "Est-ce le marché qui recule ou notre part de marché ?",
+       "it": "È il mercato che si contrae o la nostra quota?"
+      },
+      {
+       "fr": "Avons-nous perdu des clients importants ?",
+       "it": "Abbiamo perso clienti importanti?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Mix",
+      "it": "Mix"
+     },
+     "l": {
+      "fr": "poids des produits, clients ou canaux à faible marge dans les ventes",
+      "it": "peso di prodotti, clienti o canali a basso margine nelle vendite"
+     },
+     "q": [
+      {
+       "fr": "La répartition des ventes entre produits ou clients a-t-elle changé ?",
+       "it": "La ripartizione delle vendite tra prodotti o clienti è cambiata?"
+      },
+      {
+       "fr": "Vendons-nous davantage de produits à faible marge ?",
+       "it": "Vendiamo più prodotti a basso margine?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Coûts",
+    "it": "Costi"
+   },
+   "when": {
+    "fr": "Coûts = coût variable par unité × volume + coûts fixes",
+    "it": "Costi = costo variabile per unità × volume + costi fissi"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Coûts variables par unité",
+      "it": "Costi variabili per unità"
+     },
+     "l": {
+      "fr": "matières · main-d'œuvre directe · emballage · logistique · commissions",
+      "it": "materie prime · manodopera diretta · imballaggio · logistica · provvigioni"
+     },
+     "q": [
+      {
+       "fr": "Quels coûts par unité ont augmenté, et de combien ?",
+       "it": "Quali costi per unità sono aumentati, e di quanto?"
+      },
+      {
+       "fr": "Est-ce dû aux prix des fournisseurs ou à notre efficacité ?",
+       "it": "È dovuto ai prezzi dei fornitori o alla nostra efficienza?"
+      },
+      {
+       "fr": "Comment se comparent-ils à ceux d'un concurrent ?",
+       "it": "Come si confrontano con quelli di un concorrente?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Coûts fixes",
+      "it": "Costi fissi"
+     },
+     "l": {
+      "fr": "loyers · personnel · marketing · IT · amortissements · sous-activité",
+      "it": "affitti · personale · marketing · IT · ammortamenti · sottoutilizzo"
+     },
+     "q": [
+      {
+       "fr": "Nos coûts fixes ont-ils augmenté, et lesquels ?",
+       "it": "I nostri costi fissi sono aumentati, e quali?"
+      },
+      {
+       "fr": "Avons-nous fait de nouveaux investissements ou recrutements ?",
+       "it": "Abbiamo fatto nuovi investimenti o assunzioni?"
+      },
+      {
+       "fr": "Nos sites tournent-ils à pleine capacité ?",
+       "it": "I nostri siti lavorano a piena capacità?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Nous ou tout le secteur ?",
+    "it": "Noi o tutto il settore?"
+   },
+   "l": {
+    "fr": "benchmark concurrents · marge du secteur · historique",
+    "it": "confronto con i concorrenti · margine del settore · storico"
+   },
+   "q": [
+    {
+     "fr": "Nos concurrents connaissent-ils la même baisse ?",
+     "it": "I nostri concorrenti registrano lo stesso calo?"
+    },
+    {
+     "fr": "Quelle est la marge moyenne du secteur ?",
+     "it": "Qual è il margine medio del settore?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Quel segment ?",
+    "it": "Quale segmento?"
+   },
+   "l": {
+    "fr": "produit · client · canal · région · site",
+    "it": "prodotto · cliente · canale · regione · sede"
+   },
+   "q": [
+    {
+     "fr": "La baisse touche-t-elle tous les produits ou certains en particulier ?",
+     "it": "Il calo riguarda tutti i prodotti o solo alcuni?"
+    },
+    {
+     "fr": "Certains clients, canaux ou régions sont-ils plus touchés ?",
+     "it": "Alcuni clienti, canali o regioni sono più colpiti?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Causes externes",
+    "it": "Cause esterne"
+   },
+   "l": {
+    "fr": "demande · substituts · concurrents · réglementation · matières · change",
+    "it": "domanda · sostituti · concorrenti · normativa · materie prime · cambi"
+   },
+   "q": [
+    {
+     "fr": "Un concurrent ou un substitut a-t-il changé la donne ?",
+     "it": "Un concorrente o un sostituto ha cambiato le regole del gioco?"
+    },
+    {
+     "fr": "La réglementation, les matières ou le change ont-ils bougé ?",
+     "it": "La normativa, le materie prime o i cambi si sono mossi?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques des solutions",
+    "it": "Rischi delle soluzioni"
+   },
+   "l": {
+    "fr": "réaction des clients et concurrents · qualité · image · délai",
+    "it": "reazione di clienti e concorrenti · qualità · immagine · tempi"
+   },
+   "q": [
+    {
+     "fr": "Comment les clients réagiraient-ils à une hausse de prix ?",
+     "it": "Come reagirebbero i clienti a un aumento di prezzo?"
+    },
+    {
+     "fr": "Une baisse des coûts risquerait-elle de nuire à la qualité ?",
+     "it": "Una riduzione dei costi rischierebbe di danneggiare la qualità?"
+    }
+   ]
+  }
+ ]
+}

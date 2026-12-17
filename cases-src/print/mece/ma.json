@@ -1,0 +1,465 @@
+{
+ "family": "ma",
+ "root": {
+  "fr": "Le client doit-il acquérir cette entreprise, et à quel prix ?",
+  "it": "Il cliente deve acquisire questa azienda, e a quale prezzo?"
+ },
+ "formula": {
+  "fr": "Valeur = valeur seule + synergies − prix",
+  "it": "Valore = valore stand-alone + sinergie − prezzo"
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif de l'acheteur",
+    "it": "Obiettivo dell'acquirente"
+   },
+   "l": {
+    "fr": "industriel ou fonds · motif : croissance, technologie, parts · cible chiffrée et horizon",
+    "it": "industriale o fondo · motivo: crescita, tecnologia, quote · obiettivo numerico e orizzonte"
+   },
+   "q": [
+    {
+     "fr": "Pourquoi souhaitons-nous acquérir cette entreprise ?",
+     "it": "Perché vogliamo acquisire questa azienda?"
+    },
+    {
+     "fr": "Sommes-nous un acheteur industriel ou un fonds d'investissement ?",
+     "it": "Siamo un acquirente industriale o un fondo d'investimento?"
+    },
+    {
+     "fr": "Quel objectif chiffré visons-nous, et à quel horizon ?",
+     "it": "Quale obiettivo numerico vogliamo raggiungere, e entro quando?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Périmètre de l'opération",
+    "it": "Perimetro dell'operazione"
+   },
+   "l": {
+    "fr": "100 % ou participation · toute l'entreprise ou une division",
+    "it": "100% o partecipazione · tutta l'azienda o una divisione"
+   },
+   "q": [
+    {
+     "fr": "Rachetons-nous 100 % de l'entreprise ou seulement une participation ?",
+     "it": "Acquistiamo il 100% dell'azienda o solo una partecipazione?"
+    },
+    {
+     "fr": "L'opération porte-t-elle sur toute l'entreprise ou sur une division ?",
+     "it": "L'operazione riguarda tutta l'azienda o una sola divisione?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Contexte de la vente",
+    "it": "Contesto della vendita"
+   },
+   "l": {
+    "fr": "raison de la vente · calendrier · autres acheteurs",
+    "it": "motivo della vendita · tempistica · altri acquirenti"
+   },
+   "q": [
+    {
+     "fr": "Pourquoi le vendeur cède-t-il l'entreprise maintenant ?",
+     "it": "Perché il venditore cede l'azienda proprio ora?"
+    },
+    {
+     "fr": "D'autres acheteurs sont-ils intéressés, et quel est le calendrier ?",
+     "it": "Ci sono altri acquirenti interessati, e qual è la tempistica?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Valeur de la cible seule",
+    "it": "Valore del target da solo"
+   },
+   "when": {
+    "fr": "Combien vaut la cible sans nous : son marché, sa place, ses chiffres.",
+    "it": "Quanto vale il target senza di noi: il suo mercato, la sua posizione, i suoi numeri."
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Marché de la cible",
+      "it": "Mercato del target"
+     },
+     "l": {
+      "fr": "taille · croissance · cycles · réglementation",
+      "it": "dimensione · crescita · cicli · normativa"
+     },
+     "q": [
+      {
+       "fr": "Quelle est la taille du marché de la cible, et à quel rythme croît-il ?",
+       "it": "Qual è la dimensione del mercato del target, e a che ritmo cresce?"
+      },
+      {
+       "fr": "Ce marché est-il cyclique ou réglementé ?",
+       "it": "Questo mercato è ciclico o regolamentato?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Position concurrentielle",
+      "it": "Posizione competitiva"
+     },
+     "l": {
+      "fr": "part de marché · principaux concurrents · barrières à l'entrée",
+      "it": "quota di mercato · principali concorrenti · barriere all'ingresso"
+     },
+     "q": [
+      {
+       "fr": "Quelle est la part de marché de la cible ?",
+       "it": "Qual è la quota di mercato del target?"
+      },
+      {
+       "fr": "Qui sont les principaux concurrents ?",
+       "it": "Chi sono i principali concorrenti?"
+      },
+      {
+       "fr": "Est-il facile pour un nouvel acteur d'entrer ?",
+       "it": "È facile per un nuovo operatore entrare?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Rentabilité et actifs",
+      "it": "Redditività e asset"
+     },
+     "l": {
+      "fr": "revenus et marges sur 3–5 ans · clients, marque, brevets, sites · dettes, litiges",
+      "it": "ricavi e margini su 3–5 anni · clienti, marchio, brevetti, siti · debiti, contenziosi"
+     },
+     "q": [
+      {
+       "fr": "Quels sont les revenus et la marge de la cible, et leur évolution ?",
+       "it": "Quali sono i ricavi e il margine del target, e come sono cambiati?"
+      },
+      {
+       "fr": "Quels actifs ont le plus de valeur : clients, brevets, sites ?",
+       "it": "Quali asset hanno più valore: clienti, brevetti, stabilimenti?"
+      },
+      {
+       "fr": "A-t-elle des dettes, des litiges ou des clients trop importants ?",
+       "it": "Ha debiti, contenziosi o clienti troppo importanti?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Valeur des synergies",
+    "it": "Valore delle sinergie"
+   },
+   "when": {
+    "fr": "Ce que la cible vaut en plus entre nos mains, net du coût pour l'intégrer.",
+    "it": "Quanto vale in più il target nelle nostre mani, al netto del costo per integrarlo."
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Synergies de revenus",
+      "it": "Sinergie di ricavo"
+     },
+     "l": {
+      "fr": "ventes croisées · nouveaux clients · nouveaux pays ou canaux · prix",
+      "it": "vendite incrociate · nuovi clienti · nuovi paesi o canali · prezzi"
+     },
+     "q": [
+      {
+       "fr": "Pouvons-nous vendre nos produits aux clients de la cible, et inversement ?",
+       "it": "Possiamo vendere i nostri prodotti ai clienti del target, e viceversa?"
+      },
+      {
+       "fr": "La cible nous ouvre-t-elle de nouveaux pays ou canaux ?",
+       "it": "Il target ci apre nuovi paesi o canali?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Synergies de coûts",
+      "it": "Sinergie di costo"
+     },
+     "l": {
+      "fr": "achats regroupés · sites en double · fonctions centrales · logistique",
+      "it": "acquisti consolidati · sedi doppie · funzioni centrali · logistica"
+     },
+     "q": [
+      {
+       "fr": "Avons-nous des fournisseurs ou des sites en commun ?",
+       "it": "Abbiamo fornitori o sedi in comune?"
+      },
+      {
+       "fr": "Quelles fonctions pourraient être regroupées ?",
+       "it": "Quali funzioni potrebbero essere accorpate?"
+      },
+      {
+       "fr": "En combien de temps ces économies seraient-elles réalisées ?",
+       "it": "In quanto tempo si otterrebbero questi risparmi?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Coûts d'intégration",
+      "it": "Costi di integrazione"
+     },
+     "l": {
+      "fr": "informatique · personnel et départs · marque · coûts ponctuels",
+      "it": "informatica · personale e uscite · marchio · costi una tantum"
+     },
+     "q": [
+      {
+       "fr": "Combien coûterait l'intégration, et sur quelle durée ?",
+       "it": "Quanto costerebbe l'integrazione, e su quale periodo?"
+      },
+      {
+       "fr": "Nos systèmes informatiques sont-ils compatibles ?",
+       "it": "I nostri sistemi informatici sono compatibili?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Prix et financement",
+    "it": "Prezzo e finanziamento"
+   },
+   "when": {
+    "fr": "Le prix demandé laisse-t-il une valeur nette positive pour nous ?",
+    "it": "Il prezzo richiesto ci lascia un valore netto positivo?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Valorisation",
+      "it": "Valutazione"
+     },
+     "l": {
+      "fr": "multiples du secteur · flux actualisés · transactions comparables",
+      "it": "multipli di settore · flussi attualizzati · transazioni comparabili"
+     },
+     "q": [
+      {
+       "fr": "Quel multiple est pratiqué dans le secteur ?",
+       "it": "Quale multiplo si usa nel settore?"
+      },
+      {
+       "fr": "Avons-nous des transactions comparables récentes ?",
+       "it": "Abbiamo transazioni comparabili recenti?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Prix demandé vs valeur",
+      "it": "Prezzo richiesto vs valore"
+     },
+     "l": {
+      "fr": "prix demandé · valeur seule + synergies · part des synergies cédée au vendeur",
+      "it": "prezzo richiesto · valore da solo + sinergie · quota di sinergie ceduta al venditore"
+     },
+     "q": [
+      {
+       "fr": "Quel est le prix demandé par le vendeur ?",
+       "it": "Qual è il prezzo richiesto dal venditore?"
+      },
+      {
+       "fr": "Quelle prime au-dessus de la valeur seule sommes-nous prêts à payer ?",
+       "it": "Quale premio sopra il valore da solo siamo disposti a pagare?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Financement et rendement",
+      "it": "Finanziamento e rendimento"
+     },
+     "l": {
+      "fr": "trésorerie · dette · actions · rendement minimum · délai de récupération",
+      "it": "liquidità · debito · azioni · rendimento minimo · tempo di recupero"
+     },
+     "q": [
+      {
+       "fr": "Comment l'acquisition serait-elle financée : trésorerie, dette, actions ?",
+       "it": "Come verrebbe finanziata l'acquisizione: liquidità, debito, azioni?"
+      },
+      {
+       "fr": "Quel rendement minimum attendons-nous de l'investissement ?",
+       "it": "Quale rendimento minimo ci aspettiamo dall'investimento?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Faisabilité",
+    "it": "Fattibilità"
+   },
+   "when": {
+    "fr": "L'opération peut-elle être autorisée, puis réussie par nous ?",
+    "it": "L'operazione può essere autorizzata, e poi portata al successo da noi?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Régulateur et antitrust",
+      "it": "Regolatore e antitrust"
+     },
+     "l": {
+      "fr": "part de marché combinée · autorisations · conditions imposées",
+      "it": "quota di mercato combinata · autorizzazioni · condizioni imposte"
+     },
+     "q": [
+      {
+       "fr": "Quelle serait notre part de marché combinée ?",
+       "it": "Quale sarebbe la nostra quota di mercato combinata?"
+      },
+      {
+       "fr": "L'autorité de la concurrence risque-t-elle de bloquer l'opération ?",
+       "it": "L'autorità antitrust rischia di bloccare l'operazione?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Intégration et culture",
+      "it": "Integrazione e cultura"
+     },
+     "l": {
+      "fr": "culture · dirigeants et talents clés · rétention des clients",
+      "it": "cultura · dirigenti e talenti chiave · fidelizzazione dei clienti"
+     },
+     "q": [
+      {
+       "fr": "Les cultures des deux entreprises sont-elles proches ?",
+       "it": "Le culture delle due aziende sono simili?"
+      },
+      {
+       "fr": "Les dirigeants et talents clés resteraient-ils ?",
+       "it": "I dirigenti e i talenti chiave resterebbero?"
+      },
+      {
+       "fr": "Certains clients pourraient-ils partir après le rachat ?",
+       "it": "Alcuni clienti potrebbero andarsene dopo l'acquisizione?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Compétences de l'acheteur",
+      "it": "Competenze dell'acquirente"
+     },
+     "l": {
+      "fr": "connaissance du secteur · expérience des acquisitions · capacité de gestion",
+      "it": "conoscenza del settore · esperienza di acquisizioni · capacità di gestione"
+     },
+     "q": [
+      {
+       "fr": "Connaissons-nous déjà ce secteur ?",
+       "it": "Conosciamo già questo settore?"
+      },
+      {
+       "fr": "Avons-nous déjà réussi des acquisitions par le passé ?",
+       "it": "Abbiamo già portato a termine con successo delle acquisizioni?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Nous ou tout le secteur ?",
+    "it": "Noi o tutto il settore?"
+   },
+   "l": {
+    "fr": "croissance et marges de la cible vs secteur · cause propre à la cible ou au marché",
+    "it": "crescita e margini del target vs settore · causa propria del target o del mercato"
+   },
+   "q": [
+    {
+     "fr": "La cible fait-elle mieux ou moins bien que la moyenne du secteur ?",
+     "it": "Il target fa meglio o peggio della media del settore?"
+    },
+    {
+     "fr": "Ses difficultés viennent-elles d'elle-même ou de tout le marché ?",
+     "it": "Le sue difficoltà dipendono da lui o da tutto il mercato?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques principaux",
+    "it": "Rischi principali"
+   },
+   "l": {
+    "fr": "synergies surestimées ou tardives · cycle du marché · départs de clients",
+    "it": "sinergie sovrastimate o in ritardo · ciclo del mercato · perdita di clienti"
+   },
+   "q": [
+    {
+     "fr": "Quelles hypothèses de synergies sont les plus incertaines ?",
+     "it": "Quali ipotesi di sinergia sono le più incerte?"
+    },
+    {
+     "fr": "L'opération reste-t-elle rentable si les synergies arrivent en retard ?",
+     "it": "L'operazione resta redditizia se le sinergie arrivano in ritardo?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Alternatives au rachat",
+    "it": "Alternative all'acquisizione"
+   },
+   "l": {
+    "fr": "autre cible · croissance interne · partenariat",
+    "it": "altro target · crescita interna · partnership"
+   },
+   "q": [
+    {
+     "fr": "Existe-t-il d'autres cibles possibles ?",
+     "it": "Esistono altri target possibili?"
+    },
+    {
+     "fr": "Pourrions-nous atteindre le même objectif seuls ou en partenariat ?",
+     "it": "Potremmo raggiungere lo stesso obiettivo da soli o con una partnership?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Sortie (si l'acheteur est un fonds)",
+    "it": "Uscita (se chi compra è un fondo)"
+   },
+   "l": {
+    "fr": "durée de détention · revente à un industriel ou un fonds · Bourse · rendement",
+    "it": "durata dell'investimento · vendita a un industriale o a un fondo · Borsa · rendimento"
+   },
+   "q": [
+    {
+     "fr": "Combien de temps le fonds compte-t-il garder la cible ?",
+     "it": "Per quanto tempo il fondo intende tenere il target?"
+    },
+    {
+     "fr": "Comment en sortir : revente à un industriel, à un fonds, en Bourse ?",
+     "it": "Come uscirne: vendita a un industriale, a un fondo, in Borsa?"
+    }
+   ]
+  }
+ ]
+}

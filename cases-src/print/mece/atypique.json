@@ -1,0 +1,381 @@
+{
+ "family": "atypique",
+ "root": {
+  "fr": "Comment remplir la mission avec les ressources disponibles ?",
+  "it": "Come realizzare la missione con le risorse disponibili?"
+ },
+ "formula": {
+  "fr": "Meilleure option = impact le plus élevé par euro, financée et faisable",
+  "it": "Opzione migliore = impatto più alto per euro, finanziata e fattibile"
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif",
+    "it": "Obiettivo"
+   },
+   "l": {
+    "fr": "mission · indicateur de succès · cible chiffrée · échéance",
+    "it": "missione · indicatore di successo · obiettivo numerico · scadenza"
+   },
+   "q": [
+    {
+     "fr": "Quel est l'objectif principal du client ?",
+     "it": "Qual è l'obiettivo principale del cliente?"
+    },
+    {
+     "fr": "Comment mesure-t-on le succès, et quelle cible chiffrée visons-nous ?",
+     "it": "Come si misura il successo, e quale obiettivo numerico vogliamo raggiungere?"
+    },
+    {
+     "fr": "Y a-t-il une échéance à respecter ?",
+     "it": "C'è una scadenza da rispettare?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Situation et ressources",
+    "it": "Situazione e risorse"
+   },
+   "l": {
+    "fr": "résultats aujourd'hui · budget · personnes · lieux · partenaires",
+    "it": "risultati oggi · budget · persone · luoghi · partner"
+   },
+   "q": [
+    {
+     "fr": "Où en sommes-nous aujourd'hui sur cet indicateur ?",
+     "it": "A che punto siamo oggi su questo indicatore?"
+    },
+    {
+     "fr": "Quel budget est disponible, et sur quelle période ?",
+     "it": "Qual è il budget disponibile, e su quale periodo?"
+    },
+    {
+     "fr": "De quelles autres ressources disposons-nous : personnes, lieux, partenaires ?",
+     "it": "Di quali altre risorse disponiamo: persone, luoghi, partner?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Options et critères",
+    "it": "Opzioni e criteri"
+   },
+   "l": {
+    "fr": "pistes du client · options exclues · critères qui comptent le plus",
+    "it": "ipotesi del cliente · opzioni escluse · criteri che contano di più"
+   },
+   "q": [
+    {
+     "fr": "Le client a-t-il déjà des pistes en tête ?",
+     "it": "Il cliente ha già delle ipotesi in mente?"
+    },
+    {
+     "fr": "Quels critères comptent le plus pour le client ?",
+     "it": "Quali criteri contano di più per il cliente?"
+    },
+    {
+     "fr": "Y a-t-il des options exclues d'emblée ?",
+     "it": "Ci sono opzioni escluse fin da subito?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Impact",
+    "it": "Impatto"
+   },
+   "when": {
+    "fr": "Combien de bien chaque option produit-elle, et pour qui ?",
+    "it": "Quanto bene produce ciascuna opzione, e per chi?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Bénéficiaires",
+      "it": "Beneficiari"
+     },
+     "l": {
+      "fr": "qui · combien · besoins · part atteinte par chaque option",
+      "it": "chi · quanti · bisogni · quota raggiunta da ciascuna opzione"
+     },
+     "q": [
+      {
+       "fr": "Qui sont les bénéficiaires, et combien sont-ils ?",
+       "it": "Chi sono i beneficiari, e quanti sono?"
+      },
+      {
+       "fr": "Combien de bénéficiaires chaque option peut-elle atteindre ?",
+       "it": "Quanti beneficiari può raggiungere ciascuna opzione?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Résultat attendu par option",
+      "it": "Risultato atteso per opzione"
+     },
+     "l": {
+      "fr": "effet par bénéficiaire · durée de l'effet · délai avant résultats",
+      "it": "effetto per beneficiario · durata dell'effetto · tempo prima dei risultati"
+     },
+     "q": [
+      {
+       "fr": "Quel résultat attend-on par bénéficiaire pour chaque option ?",
+       "it": "Quale risultato ci si aspetta per beneficiario per ciascuna opzione?"
+      },
+      {
+       "fr": "Avons-nous des données sur les résultats d'actions similaires ?",
+       "it": "Abbiamo dati sui risultati di azioni simili?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Coûts",
+    "it": "Costi"
+   },
+   "when": {
+    "fr": "Combien chaque option coûte-t-elle, sur toute sa durée ?",
+    "it": "Quanto costa ciascuna opzione, su tutta la sua durata?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Coûts ponctuels",
+      "it": "Costi una tantum"
+     },
+     "l": {
+      "fr": "construction · équipement · transport · installation · lancement",
+      "it": "costruzione · attrezzature · trasporto · installazione · avvio"
+     },
+     "q": [
+      {
+       "fr": "Quels sont les coûts de lancement de chaque option ?",
+       "it": "Quali sono i costi di avvio di ciascuna opzione?"
+      },
+      {
+       "fr": "Avons-nous des devis ou des estimations ?",
+       "it": "Abbiamo preventivi o stime?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Coûts récurrents",
+      "it": "Costi ricorrenti"
+     },
+     "l": {
+      "fr": "personnel · entretien · par an · à perpétuité (coût annuel ÷ taux)",
+      "it": "personale · manutenzione · all'anno · in perpetuo (costo annuo ÷ tasso)"
+     },
+     "q": [
+      {
+       "fr": "Quels coûts reviennent chaque année : personnel, entretien ?",
+       "it": "Quali costi si ripetono ogni anno: personale, manutenzione?"
+      },
+      {
+       "fr": "Sur quelle durée faut-il les financer, et à quel taux d'actualisation ?",
+       "it": "Per quanto tempo vanno finanziati, e con quale tasso di attualizzazione?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Financement",
+    "it": "Finanziamento"
+   },
+   "when": {
+    "fr": "Qui paie : donateurs privés, État, ou l'activité elle-même ?",
+    "it": "Chi paga: donatori privati, Stato, o l'attività stessa?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Dons privés",
+      "it": "Donazioni private"
+     },
+     "l": {
+      "fr": "nombre de donateurs × don moyen · particuliers · entreprises · grands donateurs",
+      "it": "numero di donatori × donazione media · privati · aziende · grandi donatori"
+     },
+     "q": [
+      {
+       "fr": "Combien de donateurs avons-nous, et quel est le don moyen ?",
+       "it": "Quanti donatori abbiamo, e qual è la donazione media?"
+      },
+      {
+       "fr": "Quels canaux de collecte utilisons-nous aujourd'hui ?",
+       "it": "Quali canali di raccolta usiamo oggi?"
+      },
+      {
+       "fr": "Avons-nous des grands donateurs ou des entreprises mécènes ?",
+       "it": "Abbiamo grandi donatori o aziende sponsor?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Fonds publics",
+      "it": "Fondi pubblici"
+     },
+     "l": {
+      "fr": "subventions · appels à projets · partenariats avec l'État ou les collectivités",
+      "it": "sussidi · bandi · partnership con lo Stato o gli enti locali"
+     },
+     "q": [
+      {
+       "fr": "Sommes-nous éligibles à des subventions publiques ?",
+       "it": "Siamo idonei a ricevere sussidi pubblici?"
+      },
+      {
+       "fr": "Un partenariat avec l'État ou une collectivité est-il envisageable ?",
+       "it": "È possibile una partnership con lo Stato o un ente locale?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Revenus propres",
+      "it": "Ricavi propri"
+     },
+     "l": {
+      "fr": "vente de services · billetterie · cotisations · location d'espaces",
+      "it": "vendita di servizi · biglietteria · quote associative · affitto di spazi"
+     },
+     "q": [
+      {
+       "fr": "L'activité peut-elle générer ses propres revenus ?",
+       "it": "L'attività può generare ricavi propri?"
+      },
+      {
+       "fr": "Les bénéficiaires peuvent-ils payer une partie du service ?",
+       "it": "I beneficiari possono pagare una parte del servizio?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Faisabilité",
+    "it": "Fattibilità"
+   },
+   "when": {
+    "fr": "Pouvons-nous la mettre en œuvre, et sera-t-elle acceptée ?",
+    "it": "Possiamo realizzarla, e sarà accettata?"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Opérationnelle",
+      "it": "Operativa"
+     },
+     "l": {
+      "fr": "équipes · logistique · lieux · délais de mise en place",
+      "it": "squadre · logistica · luoghi · tempi di attuazione"
+     },
+     "q": [
+      {
+       "fr": "Avons-nous les équipes et la logistique pour mettre l'option en œuvre ?",
+       "it": "Abbiamo le squadre e la logistica per realizzare l'opzione?"
+      },
+      {
+       "fr": "Combien de temps faut-il pour la mettre en place ?",
+       "it": "Quanto tempo serve per metterla in atto?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Acceptabilité",
+      "it": "Accettabilità"
+     },
+     "l": {
+      "fr": "bénéficiaires · financeurs · élus · médias et opinion · image",
+      "it": "beneficiari · finanziatori · politici · media e opinione pubblica · immagine"
+     },
+     "q": [
+      {
+       "fr": "Quelles parties prenantes ont leur mot à dire ?",
+       "it": "Quali parti interessate hanno voce in capitolo?"
+      },
+      {
+       "fr": "Comment le public et les médias pourraient-ils réagir ?",
+       "it": "Come potrebbero reagire il pubblico e i media?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Nous ou les autres organisations ?",
+    "it": "Noi o le altre organizzazioni?"
+   },
+   "l": {
+    "fr": "organisations comparables · autres pays · ce qui a marché ou échoué",
+    "it": "organizzazioni simili · altri paesi · cosa ha funzionato o fallito"
+   },
+   "q": [
+    {
+     "fr": "D'autres organisations ont-elles déjà fait quelque chose de similaire ?",
+     "it": "Altre organizzazioni hanno già fatto qualcosa di simile?"
+    },
+    {
+     "fr": "Faisons-nous mieux ou moins bien qu'elles, à budget égal ?",
+     "it": "Facciamo meglio o peggio di loro, a parità di budget?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques principaux",
+    "it": "Rischi principali"
+   },
+   "l": {
+    "fr": "imprévus · dépendance à un financeur · effets indésirables",
+    "it": "imprevisti · dipendenza da un finanziatore · effetti indesiderati"
+   },
+   "q": [
+    {
+     "fr": "Quels obstacles pratiques pourraient retarder le projet ?",
+     "it": "Quali ostacoli pratici potrebbero ritardare il progetto?"
+    },
+    {
+     "fr": "Dépendons-nous trop d'un seul financeur ?",
+     "it": "Dipendiamo troppo da un solo finanziatore?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Calendrier et suivi",
+    "it": "Tempistica e monitoraggio"
+   },
+   "l": {
+    "fr": "étapes · projet pilote · indicateurs de suivi",
+    "it": "fasi · progetto pilota · indicatori di monitoraggio"
+   },
+   "q": [
+    {
+     "fr": "Pouvons-nous commencer par un projet pilote ?",
+     "it": "Possiamo iniziare con un progetto pilota?"
+    },
+    {
+     "fr": "Quels indicateurs suivrons-nous pour mesurer les progrès ?",
+     "it": "Quali indicatori seguiremo per misurare i progressi?"
+    }
+   ]
+  }
+ ]
+}

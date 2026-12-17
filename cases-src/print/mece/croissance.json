@@ -1,0 +1,485 @@
+{
+ "family": "croissance",
+ "root": {
+  "fr": "Comment atteindre l'objectif de croissance ?",
+  "it": "Come raggiungere l'obiettivo di crescita?"
+ },
+ "formula": {
+  "fr": "Ansoff : clients (actuels / nouveaux) × produits (actuels / nouveaux)",
+  "it": "Ansoff: clienti (attuali / nuovi) × prodotti (attuali / nuovi)"
+ },
+ "avant": [
+  {
+   "t": {
+    "fr": "Objectif chiffré",
+    "it": "Obiettivo in cifre"
+   },
+   "l": {
+    "fr": "objectif en € ou en % · horizon · croissance passée",
+    "it": "obiettivo in € o in % · orizzonte · crescita passata"
+   },
+   "q": [
+    {
+     "fr": "Quel est l'objectif de croissance, et à quel horizon ?",
+     "it": "Qual è l'obiettivo di crescita, e con quale orizzonte?"
+    },
+    {
+     "fr": "S'agit-il de chiffre d'affaires ou de profit ?",
+     "it": "Si parla di fatturato o di profitto?"
+    },
+    {
+     "fr": "Quelle a été notre croissance ces dernières années ?",
+     "it": "Qual è stata la nostra crescita negli ultimi anni?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Périmètre",
+    "it": "Perimetro"
+   },
+   "l": {
+    "fr": "activités concernées · croissance organique et/ou externe autorisée",
+    "it": "attività interessate · crescita organica e/o esterna ammessa"
+   },
+   "q": [
+    {
+     "fr": "L'objectif porte-t-il sur toute l'entreprise ou une activité ?",
+     "it": "L'obiettivo riguarda tutta l'azienda o una sola attività?"
+    },
+    {
+     "fr": "Le client est-il ouvert aux acquisitions et partenariats ?",
+     "it": "Il cliente è aperto ad acquisizioni e partnership?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Point de départ et moyens",
+    "it": "Punto di partenza e mezzi"
+   },
+   "l": {
+    "fr": "produits · clients · canaux actuels · budget · capacité d'endettement",
+    "it": "prodotti · clienti · canali attuali · budget · capacità di indebitamento"
+   },
+   "q": [
+    {
+     "fr": "Quels sont aujourd'hui nos produits, clients et canaux ?",
+     "it": "Quali sono oggi i nostri prodotti, clienti e canali?"
+    },
+    {
+     "fr": "Quel budget le client peut-il consacrer à cette croissance ?",
+     "it": "Quale budget può dedicare il cliente a questa crescita?"
+    },
+    {
+     "fr": "Peut-il s'endetter davantage ?",
+     "it": "Può indebitarsi ulteriormente?"
+    }
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "t": {
+    "fr": "Clients actuels × produits actuels",
+    "it": "Clienti attuali × prodotti attuali"
+   },
+   "when": {
+    "fr": "Pénétration : vendre plus de nos produits à nos clients (organique)",
+    "it": "Penetrazione: vendere più prodotti nostri ai nostri clienti (organica)"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Rétention",
+      "it": "Fidelizzazione"
+     },
+     "l": {
+      "fr": "clients conservés · attrition · fidélité · abonnement (organique)",
+      "it": "clienti mantenuti · abbandono · fedeltà · abbonamento (organica)"
+     },
+     "q": [
+      {
+       "fr": "Quel est notre taux d'attrition annuel ?",
+       "it": "Qual è il nostro tasso di abbandono annuo?"
+      },
+      {
+       "fr": "Pour quelles raisons nos clients nous quittent-ils ?",
+       "it": "Per quali motivi i nostri clienti ci lasciano?"
+      },
+      {
+       "fr": "Avons-nous un programme de fidélité ou un abonnement ?",
+       "it": "Abbiamo un programma fedeltà o un abbonamento?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Fréquence d'achat",
+      "it": "Frequenza d'acquisto"
+     },
+     "l": {
+      "fr": "achats par client et par an · nouvelles occasions d'usage (organique)",
+      "it": "acquisti per cliente all'anno · nuove occasioni d'uso (organica)"
+     },
+     "q": [
+      {
+       "fr": "À quelle fréquence nos clients achètent-ils aujourd'hui ?",
+       "it": "Con quale frequenza acquistano oggi i nostri clienti?"
+      },
+      {
+       "fr": "Y a-t-il des occasions d'achat que nous ne couvrons pas ?",
+       "it": "Ci sono occasioni d'acquisto che non copriamo?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Panier moyen",
+      "it": "Scontrino medio"
+     },
+     "l": {
+      "fr": "articles par achat · ventes croisées de nos produits (organique)",
+      "it": "articoli per acquisto · vendite incrociate dei nostri prodotti (organica)"
+     },
+     "q": [
+      {
+       "fr": "Quel est notre panier moyen, et comment évolue-t-il ?",
+       "it": "Qual è il nostro scontrino medio, e come evolve?"
+      },
+      {
+       "fr": "Nos clients achètent-ils plusieurs de nos produits ?",
+       "it": "I nostri clienti acquistano più prodotti nostri?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Prix",
+      "it": "Prezzo"
+     },
+     "l": {
+      "fr": "niveau de prix · montée en gamme · remises et promotions (organique)",
+      "it": "livello di prezzo · passaggio a gamma superiore · sconti e promozioni (organica)"
+     },
+     "q": [
+      {
+       "fr": "Avons-nous une marge de manœuvre sur les prix ?",
+       "it": "Abbiamo margine di manovra sui prezzi?"
+      },
+      {
+       "fr": "Quand avons-nous augmenté nos prix pour la dernière fois ?",
+       "it": "Quando abbiamo aumentato i prezzi l'ultima volta?"
+      },
+      {
+       "fr": "Quelle part de nos ventes se fait en promotion ?",
+       "it": "Quale parte delle nostre vendite avviene in promozione?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Nouveaux clients × produits actuels",
+    "it": "Nuovi clienti × prodotti attuali"
+   },
+   "when": {
+    "fr": "Développement de marché : nos produits pour d'autres clients",
+    "it": "Sviluppo del mercato: i nostri prodotti per altri clienti"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Nouveaux segments",
+      "it": "Nuovi segmenti"
+     },
+     "l": {
+      "fr": "autres types de clients dans nos zones : âge · revenu · entreprises",
+      "it": "altri tipi di clienti nelle nostre aree: età · reddito · aziende"
+     },
+     "q": [
+      {
+       "fr": "Quels types de clients n'achètent pas encore chez nous ?",
+       "it": "Quali tipi di clienti non acquistano ancora da noi?"
+      },
+      {
+       "fr": "Quelle est la taille de ces segments ?",
+       "it": "Quanto sono grandi questi segmenti?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Nouvelles géographies",
+      "it": "Nuove aree geografiche"
+     },
+     "l": {
+      "fr": "régions · pays · seul, avec un partenaire local ou par acquisition",
+      "it": "regioni · paesi · da soli, con un partner locale o tramite acquisizione"
+     },
+     "q": [
+      {
+       "fr": "Dans quelles régions ou quels pays sommes-nous présents ?",
+       "it": "In quali regioni o paesi siamo presenti?"
+      },
+      {
+       "fr": "Avons-nous des données sur la demande dans d'autres zones ?",
+       "it": "Abbiamo dati sulla domanda in altre aree?"
+      },
+      {
+       "fr": "Pourrions-nous racheter un acteur local ou nous y associer ?",
+       "it": "Potremmo acquisire un operatore locale o allearci con lui?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Nouveaux canaux",
+      "it": "Nuovi canali"
+     },
+     "l": {
+      "fr": "clients de nos zones non atteints : en ligne · distributeurs · partenaires",
+      "it": "clienti delle nostre aree non raggiunti: online · distributori · partner"
+     },
+     "q": [
+      {
+       "fr": "Par quels canaux vendons-nous aujourd'hui, et dans quelle part ?",
+       "it": "Attraverso quali canali vendiamo oggi, e in che proporzione?"
+      },
+      {
+       "fr": "Nos concurrents utilisent-ils des canaux que nous n'avons pas ?",
+       "it": "I concorrenti usano canali che noi non abbiamo?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Clients actuels × nouveaux produits",
+    "it": "Clienti attuali × nuovi prodotti"
+   },
+   "when": {
+    "fr": "Développement de produits : de nouvelles offres pour nos clients",
+    "it": "Sviluppo di prodotti: nuove offerte per i nostri clienti"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Extension de gamme",
+      "it": "Estensione di gamma"
+     },
+     "l": {
+      "fr": "variantes · catégories proches · en interne, sous licence ou par rachat",
+      "it": "varianti · categorie vicine · internamente, su licenza o tramite acquisizione"
+     },
+     "q": [
+      {
+       "fr": "Quelles catégories proches nos clients achètent-ils ailleurs ?",
+       "it": "Quali categorie vicine i nostri clienti comprano altrove?"
+      },
+      {
+       "fr": "Nos fournisseurs actuels peuvent-ils couvrir ces produits ?",
+       "it": "I nostri fornitori attuali possono coprire questi prodotti?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Services",
+      "it": "Servizi"
+     },
+     "l": {
+      "fr": "installation · entretien · financement · en interne ou par partenariat",
+      "it": "installazione · manutenzione · finanziamento · internamente o in partnership"
+     },
+     "q": [
+      {
+       "fr": "Quels services nos clients achètent-ils autour de nos produits ?",
+       "it": "Quali servizi acquistano i nostri clienti attorno ai nostri prodotti?"
+      },
+      {
+       "fr": "Ces services sont-ils vendus aujourd'hui par des tiers ?",
+       "it": "Questi servizi sono venduti oggi da terzi?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Innovation",
+      "it": "Innovazione"
+     },
+     "l": {
+      "fr": "produit nouveau pour nos clients · R&D interne ou rachat d'une jeune pousse",
+      "it": "prodotto nuovo per i nostri clienti · R&S interna o acquisizione di una startup"
+     },
+     "q": [
+      {
+       "fr": "Avons-nous des projets de nouveaux produits en développement ?",
+       "it": "Abbiamo progetti di nuovi prodotti in sviluppo?"
+      },
+      {
+       "fr": "Quels besoins clients ne sont pas encore couverts ?",
+       "it": "Quali bisogni dei clienti non sono ancora coperti?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Nouveaux clients × nouveaux produits",
+    "it": "Nuovi clienti × nuovi prodotti"
+   },
+   "when": {
+    "fr": "Diversification : la plus risquée, souvent par acquisition",
+    "it": "Diversificazione: la più rischiosa, spesso tramite acquisizione"
+   },
+   "leaves": [
+    {
+     "t": {
+      "fr": "Diversification liée",
+      "it": "Diversificazione correlata"
+     },
+     "l": {
+      "fr": "marché voisin qui utilise nos atouts · interne, partenariat ou acquisition",
+      "it": "mercato vicino che sfrutta i nostri punti di forza · interna, partnership o acquisizione"
+     },
+     "q": [
+      {
+       "fr": "Quels marchés voisins pourraient valoriser nos atouts ?",
+       "it": "Quali mercati vicini potrebbero valorizzare i nostri punti di forza?"
+      },
+      {
+       "fr": "Notre marque est-elle légitime sur ces marchés ?",
+       "it": "Il nostro marchio è credibile su questi mercati?"
+      },
+      {
+       "fr": "Avons-nous des partenaires pour y entrer ?",
+       "it": "Abbiamo dei partner per entrarvi?"
+      }
+     ]
+    },
+    {
+     "t": {
+      "fr": "Diversification non liée",
+      "it": "Diversificazione non correlata"
+     },
+     "l": {
+      "fr": "nouveau secteur sans lien avec nos activités · surtout par acquisition",
+      "it": "nuovo settore senza legami con le nostre attività · soprattutto tramite acquisizione"
+     },
+     "q": [
+      {
+       "fr": "Le client accepte-t-il d'investir hors de son cœur de métier ?",
+       "it": "Il cliente accetta di investire fuori dal suo core business?"
+      },
+      {
+       "fr": "Y a-t-il des cibles d'acquisition déjà identifiées ?",
+       "it": "Ci sono già obiettivi di acquisizione individuati?"
+      },
+      {
+       "fr": "Quels revenus et quelle marge apporteraient-elles ?",
+       "it": "Quali ricavi e quale margine porterebbero?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "t": {
+    "fr": "Nous ou tout le secteur ?",
+    "it": "Noi o tutto il settore?"
+   },
+   "l": {
+    "fr": "croissance du marché vs la nôtre · part de marché · concurrents",
+    "it": "crescita del mercato vs la nostra · quota di mercato · concorrenti"
+   },
+   "q": [
+    {
+     "fr": "À quel rythme croît le marché dans son ensemble ?",
+     "it": "A che ritmo cresce il mercato nel suo complesso?"
+    },
+    {
+     "fr": "Notre part de marché a-t-elle évolué ?",
+     "it": "La nostra quota di mercato è cambiata?"
+    },
+    {
+     "fr": "Nos concurrents croissent-ils plus vite que nous ?",
+     "it": "I nostri concorrenti crescono più rapidamente di noi?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Impact vs objectif",
+    "it": "Impatto vs obiettivo"
+   },
+   "l": {
+    "fr": "revenus additionnels · marge · investissement, levier par levier",
+    "it": "ricavi aggiuntivi · margine · investimento, leva per leva"
+   },
+   "q": [
+    {
+     "fr": "Quel revenu additionnel peut-on attendre de chaque levier ?",
+     "it": "Quali ricavi aggiuntivi possiamo attenderci da ogni leva?"
+    },
+    {
+     "fr": "Quelle marge dégagerait chaque levier ?",
+     "it": "Quale margine genererebbe ogni leva?"
+    },
+    {
+     "fr": "Quel investissement chaque option demande-t-elle ?",
+     "it": "Quale investimento richiede ogni opzione?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Délai",
+    "it": "Tempi"
+   },
+   "l": {
+    "fr": "effet rapide ou lent · gains rapides · étapes",
+    "it": "effetto rapido o lento · risultati rapidi · tappe"
+   },
+   "q": [
+    {
+     "fr": "En combien de temps chaque levier produirait-il des résultats ?",
+     "it": "In quanto tempo ogni leva produrrebbe risultati?"
+    },
+    {
+     "fr": "Certaines actions peuvent-elles être lancées tout de suite ?",
+     "it": "Alcune azioni possono essere avviate subito?"
+    }
+   ]
+  },
+  {
+   "t": {
+    "fr": "Risques",
+    "it": "Rischi"
+   },
+   "l": {
+    "fr": "cannibalisation · compétences manquantes · réaction des concurrents",
+    "it": "cannibalizzazione · competenze mancanti · reazione dei concorrenti"
+   },
+   "q": [
+    {
+     "fr": "Ces leviers risquent-ils de cannibaliser nos ventes actuelles ?",
+     "it": "Queste leve rischiano di cannibalizzare le nostre vendite attuali?"
+    },
+    {
+     "fr": "Avons-nous les compétences en interne ?",
+     "it": "Abbiamo le competenze al nostro interno?"
+    },
+    {
+     "fr": "Comment les concurrents risquent-ils de réagir ?",
+     "it": "Come potrebbero reagire i concorrenti?"
+    }
+   ]
+  }
+ ]
+}
