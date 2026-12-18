@@ -1,0 +1,25 @@
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate and merge the lessons
+        run: python3 course-src/merge_lessons.py course-src/lessons lessons/cases/index.json "$RUNNER_TEMP/lessons.json"
+      - name: Split into one file per lesson
+        run: python3 course-src/split_lessons.py "$RUNNER_TEMP/lessons.json" "$RUNNER_TEMP/course"
+      - name: Rebuild the page and check it matches the committed one
+        run: |
+          cp lessons/00-roadmap.html "$RUNNER_TEMP/page.html"
+          python3 course-src/embed_lessons.py "$RUNNER_TEMP/page.html" "$RUNNER_TEMP/course"
+          cmp "$RUNNER_TEMP/page.html" lessons/00-roadmap.html
+      - name: Build the printable MECE sheets
+        run: python3 cases-src/print/build_print.py "$RUNNER_TEMP/mece-sheets.html"

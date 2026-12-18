@@ -1,0 +1,5 @@
+# build outputs (see "How the lessons are built" in README.md)
+lessons/course/
+lessons.json
+mece-sheets.html
+__pycache__/
